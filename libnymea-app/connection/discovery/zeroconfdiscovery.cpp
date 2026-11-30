@@ -27,7 +27,6 @@
 #include <QUuid>
 #include <QTcpSocket>
 #include <QHostAddress>
-#include <QElapsedTimer>
 
 #include "../nymeahost.h"
 #include "logging.h"
@@ -39,12 +38,12 @@ NYMEA_LOGGING_CATEGORY(dcZeroConf, "ZeroConf")
 // if the Bonjour service is not running. Probe its loopback port with a short timeout first.
 static bool bonjourServiceReachable()
 {
-    QElapsedTimer timer;
-    timer.start();
     QTcpSocket socket;
     socket.connectToHost(QHostAddress::LocalHost, 5354);
-    bool ok = socket.waitForConnected(300);
-    qCInfo(dcZeroConf()) << "TIMING: Bonjour service probe (127.0.0.1:5354):" << (ok ? "reachable" : "not reachable") << "took" << timer.elapsed() << "ms" << (ok ? QString() : socket.errorString());
+    const bool ok = socket.waitForConnected(300);
+    if (!ok) {
+        qCWarning(dcZeroConf()) << "Bonjour service not reachable on 127.0.0.1:5354:" << socket.errorString();
+    }
     return ok;
 }
 #endif
@@ -65,7 +64,7 @@ ZeroconfDiscovery::ZeroconfDiscovery(NymeaHosts *nymeaHosts, QObject *parent) :
 
 #ifdef Q_OS_WIN
     if (!bonjourServiceReachable()) {
-        qCWarning(dcZeroConf()) << "Bonjour service not available. Zeroconf discovery disabled.";
+        qCWarning(dcZeroConf()) << "Bonjour service not available. Zeroconf discovery disabled. Install Bonjour to enable it.";
         m_zeroconfWebSocket = new QZeroConf(this);
         return;
     }
