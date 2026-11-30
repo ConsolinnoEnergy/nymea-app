@@ -108,10 +108,15 @@ void UpnpDiscovery::updateInterfaces()
                     port = i;
                     break;
                 }
+                // Only a port collision is worth retrying. Any other error (e.g. address not available
+                // on APIPA/VPN/virtual adapters on Windows) fails for every port and would block startup.
+                if (socket->error() != QAbstractSocket::AddressInUseError) {
+                    break;
+                }
             }
-            if (port == 65535 || socket->state() != QUdpSocket::BoundState) {
+            if (port == -1 || socket->state() != QUdpSocket::BoundState) {
                 socket->deleteLater();
-                qCWarning(dcUPnP()) << "Discovery could not bind to interface" << netAddressEntry.ip();
+                qCWarning(dcUPnP()) << "Discovery could not bind to interface" << iface.name() << netAddressEntry.ip() << socket->errorString();
                 continue;
             }
             qCInfo(dcUPnP()) << "Discovering on" << netAddressEntry.ip() << port;
