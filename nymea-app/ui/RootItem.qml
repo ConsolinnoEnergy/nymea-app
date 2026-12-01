@@ -39,6 +39,7 @@ import "connection"
 Item {
     id: root
 
+    property bool currentHostIsHemsPro: false
     readonly property var currentPage: swipeView.currentItem ? swipeView.currentItem.pageStack.currentItem : null
     readonly property bool currentPageCompactsBottomMargin: currentPage
                                                           && currentPage.hasOwnProperty("applyRootItemBottomMarginCompaction")
@@ -176,6 +177,14 @@ Item {
                     }
 
                     readonly property HemsManager hemsManager: hemsManagerInternal
+
+                    Binding {
+                        target: root
+                        property: "currentHostIsHemsPro"
+                        value: hemsManagerInternal.isHemsPro
+                        when: swipeView.currentIndex === index
+                        restoreMode: Binding.RestoreNone
+                    }
 
                     Binding {
                         target: nymeaDiscovery

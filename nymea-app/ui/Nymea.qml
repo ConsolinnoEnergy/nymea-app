@@ -139,6 +139,7 @@ ApplicationWindow {
         leftPadding: isMobile ? 0 : (app.width - 768) / 2
         width: isMobile ? Math.min(300, app.width) : ((app.width - 768) / 2) + 300
         configuredHosts: configuredHostsModel
+        isHemsPro: rootItem.currentHostIsHemsPro
         onOpenThingSettings: rootItem.openThingSettings();
         onOpenMagicSettings: rootItem.openMagicSettings();
         onOpenSystemSettings: rootItem.openSystemSettings();
