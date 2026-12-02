@@ -40,9 +40,38 @@ ThingPageBase {
         return engine.thingManager.executeAction(root.thing.id, actionTypeId, params)
     }
 
+    RowLayout {
+        id: serialNumberLayout
+        anchors.left: parent.left
+        anchors.right: parent.right
+        anchors.top: parent.top
+        anchors.topMargin: visible ? Style.margins : 0
+        anchors.leftMargin: Style.margins
+        anchors.rightMargin: Style.margins
+        visible: thing &&
+                 thing.thingClass.interfaces.includes("gridsupport") &&
+                 engine.systemController.deviceSerialNumber.length > 0
+
+        Label {
+            Layout.fillWidth: true
+            text: qsTr("Serial number")
+            elide: Text.ElideRight
+        }
+
+        Label {
+            Layout.fillWidth: true
+            text: engine.systemController.deviceSerialNumber
+            horizontalAlignment: Text.AlignRight
+        }
+    }
+
     ListView {
         id: flickable
-        anchors.fill: parent
+        anchors.top: serialNumberLayout.visible ? serialNumberLayout.bottom : parent.top
+        anchors.right: parent.right
+        anchors.left: parent.left
+        anchors.bottom: parent.bottom
+        anchors.topMargin: serialNumberLayout.visible ? Style.smallMargins : 0
         clip: true
 
         SwipeDelegateGroup {}
@@ -186,7 +215,13 @@ ThingPageBase {
 
             Label {
                 Layout.fillWidth: true
-                Layout.minimumWidth: parent.width / 2
+                Layout.minimumWidth: {
+                    if (stateDelegateLoader.source.toString().includes("SpinBoxDelegate")) {
+                        return 0;
+                    } else {
+                        return parent.width / 2;
+                    }
+                }
                 text: stateDelegate.stateType.displayName
                 elide: Text.ElideRight
             }
