@@ -163,7 +163,7 @@ Page {
 
         Image {
             id: mainHeaderLogo
-            source: styleController ? Configuration.logoWideSource(styleController.currentStyle, hemsManager.isHemsPro) : ""
+            source: styleController ? Configuration.logoWideSource(styleController.currentStyle, hemsManager.proFeaturesAvailable) : ""
             anchors {
                 top: parent.top;
                 topMargin: contentContainer.safeAreaTop + (contentContainer.headerSize - height) / 2

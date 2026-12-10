@@ -181,7 +181,7 @@ Item {
                     Binding {
                         target: root
                         property: "currentHostIsHemsPro"
-                        value: hemsManagerInternal.isHemsPro
+                        value: hemsManagerInternal.proFeaturesAvailable
                         when: swipeView.currentIndex === index
                         restoreMode: Binding.RestoreNone
                     }
