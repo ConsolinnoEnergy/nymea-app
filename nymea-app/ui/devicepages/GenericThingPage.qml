@@ -186,7 +186,13 @@ ThingPageBase {
 
             Label {
                 Layout.fillWidth: true
-                Layout.minimumWidth: parent.width / 2
+                Layout.minimumWidth: {
+                    if (stateDelegateLoader.source.toString().includes("SpinBoxDelegate")) {
+                        return 0;
+                    } else {
+                        return parent.width / 2;
+                    }
+                }
                 text: stateDelegate.stateType.displayName
                 elide: Text.ElideRight
             }

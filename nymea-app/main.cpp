@@ -41,6 +41,7 @@
 #include <QFileInfo>
 #include <QOperatingSystemVersion>
 #include <QWindow>
+#include <QElapsedTimer>
 
 #ifdef Q_OS_WIN
 #define WIN32_LEAN_AND_MEAN
@@ -93,6 +94,8 @@ NYMEA_LOGGING_CATEGORY(qml, "qml")
 
 int main(int argc, char *argv[])
 {
+    QElapsedTimer startupTimer;
+    startupTimer.start();
 #ifdef Q_OS_WIN
     if (AttachConsole(ATTACH_PARENT_PROCESS)) {
         const bool stdoutRedirected = freopen("CONOUT$", "w", stdout) != nullptr;
@@ -360,6 +363,7 @@ int main(int argc, char *argv[])
     application.setWindowIcon(QIcon(QString(":/styles/%1/logo.svg").arg(styleController.currentStyle())));
 
     engine->load(QUrl(QLatin1String("qrc:/ui/Nymea.qml")));
+    qCInfo(dcApplication()) << "UI loaded" << startupTimer.elapsed() << "ms after start";
 
 #ifdef Q_OS_IOS
     if (!engine->rootObjects().isEmpty()) {
