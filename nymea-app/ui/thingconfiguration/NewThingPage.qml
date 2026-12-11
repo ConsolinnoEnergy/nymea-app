@@ -151,6 +151,7 @@ Page {
                 filterVendorId: vendorFilterComboBox.currentIndex >= 0 ? vendorsFilterModel.get(vendorFilterComboBox.currentIndex).vendorId : ""
                 filterString: displayNameFilterField.displayText
                 groupByInterface: true
+                hiddenThingClassIds: hemsManager.proRestrictedThingClassIds
             }
 
             onContentYChanged: print("contentY", contentY, contentHeight, originY)

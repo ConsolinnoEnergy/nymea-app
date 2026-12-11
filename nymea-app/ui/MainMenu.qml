@@ -37,6 +37,7 @@ Drawer {
     topPadding: 0
 
     property ConfiguredHostsModel configuredHosts: null
+    property bool isHemsPro: false
     readonly property Engine currentEngine: configuredHosts.count > 0 ? configuredHosts.get(configuredHosts.currentIndex).engine : null
 
     signal openThingSettings()
@@ -100,7 +101,7 @@ Drawer {
                         Layout.fillWidth: true
                         fillMode: Image.PreserveAspectFit
                         horizontalAlignment: Image.AlignLeft
-                        source: styleController ? "qrc:/styles/%1/logo-wide.svg".arg(styleController.currentStyle) : ""
+                        source: styleController ? Configuration.logoWideSource(styleController.currentStyle, root.isHemsPro) : ""
                     }
                     ProgressButton {
                         imageSource: "qrc:/icons/edit.svg"

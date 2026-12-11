@@ -38,6 +38,13 @@ Item {
 
     property string privacyPolicyUrl: ""
 
+    // Set to true if the variant ships styles/<style>/logo-wide-pro.svg for HEMS Pro backends
+    property bool hasProLogo: false
+
+    function logoWideSource(style, isHemsPro) {
+        return "qrc:/styles/%1/%2.svg".arg(style).arg(hasProLogo && isHemsPro ? "logo-wide-pro" : "logo-wide")
+    }
+
     // Enable/disable certain features
     property bool magicEnabled: false
     property bool networkSettingsEnabled: false
