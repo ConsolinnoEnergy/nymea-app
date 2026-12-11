@@ -214,6 +214,10 @@ QString ThingClass::baseInterface() const
             interface == "smartwashingmachine") {
             return "smartwhitegood";
         }
+        if (interface == "dynamicelectricitypricing" ||
+            interface == "feedintariff") {
+            return "tariffsandpayments";
+        }
     }
     return "uncategorized";
 }

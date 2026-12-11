@@ -293,6 +293,8 @@ ApplicationWindow {
             return qsTr("Home appliances");
         case "uncategorized":
             return qsTr("Uncategorized")
+        case "tariffsandpayments":
+            return qsTr("Tariffs and export payments");
         default:
             console.warn("interfaceToString unhandled interface:", name)
         }
