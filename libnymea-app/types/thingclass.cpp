@@ -132,94 +132,107 @@ void ThingClass::setProvidedInterfaces(const QStringList &providedInterfaces)
 
 QString ThingClass::baseInterface() const
 {
-    foreach (const QString &interface, m_interfaces) {
-        if (interface == "gateway") {
-            return "gateway";
-        }
-        if (interface == "shutter") {
-            return "shutter";
-        }
-        if (interface == "blind") {
-            return "blind";
-        }
-        if (interface == "garagedoor") {
-            return "garagedoor";
-        }
-        if (interface == "inputtrigger") {
-            return "inputtrigger";
-        }
-        if (interface == "awning") {
-            return "awning";
-        }
-        if (interface == "outputtrigger") {
-            return "outputtrigger";
-        }
-        if (interface == "light") {
-            return "light";
-        }
-        if (interface == "sensor") {
-            return "sensor";
-        }
-        if (interface == "weather") {
-            return "weather";
-        }
-        if (interface == "media") {
-            return "media";
-        }
-        if (interface == "button" || interface == "powerswitch") {
-            return "button";
-        }
-        if (interface == "notifications") {
-            return "notifications";
-        }
-        if (interface == "powersocket") {
-            return "powersocket";
-        }
-        if (interface == "smartmeter") {
-            return "smartmeter";
-        }
-        if (interface == "heating") {
-            return "heating";
-        }
-        if (interface == "chargers" || interface == "evcharger" || interface == "evchargerac" || interface == "evchargerdc") {
-            return "chargers";
-        }
-        if (interface == "irrigation") {
-            return "irrigation";
-        }
-        if (interface == "barcodescanner") {
-            return "barcodescanner";
-        }
-        if (interface == "cleaningrobot") {
-            return "cleaningrobot";
-        }
-        if (interface == "account") {
-            return "account";
-        }
-        if (interface == "thermostat") {
-            return "thermostat";
-        }
-        if (interface == "electricvehicle") {
-            return "electricvehicle";
-        }
-        if (interface == "ventilation") {
-            return "ventilation";
-        }
-        if (interface == "fingerprintreader") {
-            return "fingerprintreader";
-        }
-        if (interface == "smartwhitegood" ||
-            interface == "smartdishwasher" ||
-            interface == "smartdryer" ||
-            interface == "smartwashingmachine") {
-            return "smartwhitegood";
-        }
-        if (interface == "dynamicelectricitypricing" ||
-            interface == "feedintariff") {
-            return "tariffsandpayments";
-        }
+    if (m_interfaces.contains("evcharger")) {
+        return "evcharger";
     }
-    return "uncategorized";
+    else if (m_interfaces.contains("electricvehicle")) {
+        return "electricvehicle";
+    }
+    else if (m_interfaces.contains("battery")) {
+        return "battery";
+    }
+    else if (m_interfaces.contains("heating") ||
+             m_interfaces.contains("heatingrod") ||
+             m_interfaces.contains("smartheatingrod") ||
+             m_interfaces.contains("heatpump") ||
+             m_interfaces.contains("pvsurplusheatpump") ||
+             m_interfaces.contains("smartgridheatpump") ||
+             m_interfaces.contains("simpleheatpump")) {
+        return "heating";
+    }
+    else if (m_interfaces.contains("smartwhitegood") ||
+             m_interfaces.contains("smartdishwasher") ||
+             m_interfaces.contains("smartdryer") ||
+             m_interfaces.contains("smartwashingmachine")) {
+        return "smartwhitegood";
+    }
+    else if (m_interfaces.contains("powersocket")) {
+        return "powersocket";
+    }
+    else if (m_interfaces.contains("solarinverter")) {
+        return "solarinverter";
+    }
+    else if (m_interfaces.contains("dynamicelectricitypricing") ||
+             m_interfaces.contains("feedintariff")) {
+        return "tariffsandpayments";
+    }
+    else if (m_interfaces.contains("smartmeter")) {
+        return "smartmeter";
+    }
+    else if (m_interfaces.contains("gateway")) {
+        return "gateway";
+    }
+    else if (m_interfaces.contains("shutter")) {
+        return "shutter";
+    }
+    else if (m_interfaces.contains("blind")) {
+        return "blind";
+    }
+    else if (m_interfaces.contains("garagedoor")) {
+        return "garagedoor";
+    }
+    else if (m_interfaces.contains("inputtrigger")) {
+        return "inputtrigger";
+    }
+    else if (m_interfaces.contains("awning")) {
+        return "awning";
+    }
+    else if (m_interfaces.contains("outputtrigger")) {
+        return "outputtrigger";
+    }
+    else if (m_interfaces.contains("light")) {
+        return "light";
+    }
+    else if (m_interfaces.contains("sensor")) {
+        return "sensor";
+    }
+    else if (m_interfaces.contains("weather")) {
+        return "weather";
+    }
+    else if (m_interfaces.contains("media")) {
+        return "media";
+    }
+    else if (m_interfaces.contains("button") ||
+             m_interfaces.contains("powerswitch")) {
+        return "button";
+    }
+    else if (m_interfaces.contains("notifications")) {
+        return "notifications";
+    }
+    else if (m_interfaces.contains("irrigation")) {
+        return "irrigation";
+    }
+    else if (m_interfaces.contains("barcodescanner")) {
+        return "barcodescanner";
+    }
+    else if (m_interfaces.contains("cleaningrobot")) {
+        return "cleaningrobot";
+    }
+    else if (m_interfaces.contains("account")) {
+        return "account";
+    }
+    else if (m_interfaces.contains("thermostat")) {
+        return "thermostat";
+    }
+    else if (m_interfaces.contains("ventilation")) {
+        return "ventilation";
+    }
+    else if (m_interfaces.contains("fingerprintreader")) {
+        return "fingerprintreader";
+    }
+    else {
+        return "uncategorized";
+    }
 }
 
 bool ThingClass::browsable() const

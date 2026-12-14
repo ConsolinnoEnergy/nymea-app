@@ -2113,12 +2113,17 @@
 <context>
     <name>DeviceDetailsPage</name>
     <message>
-        <location filename="../ui/devicepages/DeviceDetailsPage.qml" line="62"/>
+        <location filename="../ui/devicepages/DeviceDetailsPage.qml" line="63"/>
+        <source>Serial number</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/devicepages/DeviceDetailsPage.qml" line="91"/>
         <source>States</source>
         <translation>Statussen</translation>
     </message>
     <message>
-        <location filename="../ui/devicepages/DeviceDetailsPage.qml" line="64"/>
+        <location filename="../ui/devicepages/DeviceDetailsPage.qml" line="93"/>
         <source>Events</source>
         <translation>Gebeurtenissen</translation>
     </message>
@@ -3527,12 +3532,12 @@ Probeer het nog een keer.</translation>
         <translation>Gebeurtenissen</translation>
     </message>
     <message>
-        <location filename="../ui/devicepages/GenericThingPage.qml" line="441"/>
+        <location filename="../ui/devicepages/GenericThingPage.qml" line="447"/>
         <source>Cancel</source>
         <translation>Annuleren</translation>
     </message>
     <message>
-        <location filename="../ui/devicepages/GenericThingPage.qml" line="446"/>
+        <location filename="../ui/devicepages/GenericThingPage.qml" line="452"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
@@ -5277,32 +5282,32 @@ Probeer het nog een keer.</translation>
         <translation>Log scherm</translation>
     </message>
     <message>
-        <location filename="../ui/system/LogViewerPage.qml" line="113"/>
+        <location filename="../ui/system/LogViewerPage.qml" line="115"/>
         <source>Terminated by system</source>
         <translation>Beëindigd door het systeem</translation>
     </message>
     <message>
-        <location filename="../ui/system/LogViewerPage.qml" line="115"/>
+        <location filename="../ui/system/LogViewerPage.qml" line="117"/>
         <source>Application quit</source>
         <translation>Applicatie gestopt</translation>
     </message>
     <message>
-        <location filename="../ui/system/LogViewerPage.qml" line="117"/>
+        <location filename="../ui/system/LogViewerPage.qml" line="119"/>
         <source>Application error</source>
         <translation>Applicatiefout</translation>
     </message>
     <message>
-        <location filename="../ui/system/LogViewerPage.qml" line="119"/>
+        <location filename="../ui/system/LogViewerPage.qml" line="121"/>
         <source>Unknown reason</source>
         <translation>Onbekende reden</translation>
     </message>
     <message>
-        <location filename="../ui/system/LogViewerPage.qml" line="158"/>
+        <location filename="../ui/system/LogViewerPage.qml" line="161"/>
         <source>Started</source>
         <translation>Gestart</translation>
     </message>
     <message>
-        <location filename="../ui/system/LogViewerPage.qml" line="160"/>
+        <location filename="../ui/system/LogViewerPage.qml" line="163"/>
         <source>Stopped</source>
         <translation>Gestopt</translation>
     </message>
@@ -5315,42 +5320,42 @@ Probeer het nog een keer.</translation>
         <translation>Log scherm</translation>
     </message>
     <message>
-        <location filename="../ui/system/LogViewerPagePre18.qml" line="143"/>
+        <location filename="../ui/system/LogViewerPagePre18.qml" line="145"/>
         <source>%1 Server</source>
         <translation>%1 Server</translation>
     </message>
     <message>
-        <location filename="../ui/system/LogViewerPagePre18.qml" line="162"/>
+        <location filename="../ui/system/LogViewerPagePre18.qml" line="165"/>
         <source>System started</source>
         <translation>Systeem gestart</translation>
     </message>
     <message>
-        <location filename="../ui/system/LogViewerPagePre18.qml" line="170"/>
+        <location filename="../ui/system/LogViewerPagePre18.qml" line="173"/>
         <source>Rule triggered</source>
         <translation>Regel geactiveerd</translation>
     </message>
     <message>
-        <location filename="../ui/system/LogViewerPagePre18.qml" line="172"/>
+        <location filename="../ui/system/LogViewerPagePre18.qml" line="175"/>
         <source>Actions executed</source>
         <translation>Actie uitgevoerd</translation>
     </message>
     <message>
-        <location filename="../ui/system/LogViewerPagePre18.qml" line="174"/>
+        <location filename="../ui/system/LogViewerPagePre18.qml" line="177"/>
         <source>Rule active</source>
         <translation>Regel actief</translation>
     </message>
     <message>
-        <location filename="../ui/system/LogViewerPagePre18.qml" line="174"/>
+        <location filename="../ui/system/LogViewerPagePre18.qml" line="177"/>
         <source>Rule inactive</source>
         <translation>Regel inactief</translation>
     </message>
     <message>
-        <location filename="../ui/system/LogViewerPagePre18.qml" line="176"/>
+        <location filename="../ui/system/LogViewerPagePre18.qml" line="179"/>
         <source>Exit actions executed</source>
         <translation>Beëindig uitgevoerde acties</translation>
     </message>
     <message>
-        <location filename="../ui/system/LogViewerPagePre18.qml" line="178"/>
+        <location filename="../ui/system/LogViewerPagePre18.qml" line="181"/>
         <source>Enabled changed</source>
         <translation>Inschakelen is veranderd</translation>
     </message>
@@ -5644,52 +5649,52 @@ Probeer het nog een keer.</translation>
 <context>
     <name>MainMenu</name>
     <message>
-        <location filename="../ui/MainMenu.qml" line="347"/>
+        <location filename="../ui/MainMenu.qml" line="348"/>
         <source>Configure things</source>
         <translation>Dingen instellen</translation>
     </message>
     <message>
-        <location filename="../ui/MainMenu.qml" line="361"/>
+        <location filename="../ui/MainMenu.qml" line="362"/>
         <source>Magic</source>
         <translation>Magie</translation>
     </message>
     <message>
-        <location filename="../ui/MainMenu.qml" line="375"/>
+        <location filename="../ui/MainMenu.qml" line="376"/>
         <source>Configure main view</source>
         <translation>Stel het thuisscherm in</translation>
     </message>
     <message>
-        <location filename="../ui/MainMenu.qml" line="140"/>
+        <location filename="../ui/MainMenu.qml" line="141"/>
         <source>New connection</source>
         <translation>Nieuwe verbinding</translation>
     </message>
     <message>
-        <location filename="../ui/MainMenu.qml" line="224"/>
+        <location filename="../ui/MainMenu.qml" line="225"/>
         <source>Remove connection?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/MainMenu.qml" line="225"/>
+        <location filename="../ui/MainMenu.qml" line="226"/>
         <source>Are you sure you want to &lt;b&gt;remove&lt;/b&gt; the connection to &lt;b&gt;“%1“&lt;/b&gt;?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/MainMenu.qml" line="229"/>
+        <location filename="../ui/MainMenu.qml" line="230"/>
         <source>Remove</source>
         <translation type="unfinished">Verwijderen</translation>
     </message>
     <message>
-        <location filename="../ui/MainMenu.qml" line="233"/>
+        <location filename="../ui/MainMenu.qml" line="234"/>
         <source>Cancel</source>
         <translation type="unfinished">Annuleren</translation>
     </message>
     <message>
-        <location filename="../ui/MainMenu.qml" line="317"/>
+        <location filename="../ui/MainMenu.qml" line="318"/>
         <source>Set up another...</source>
         <translation>Stel een andere in...</translation>
     </message>
     <message>
-        <location filename="../ui/MainMenu.qml" line="388"/>
+        <location filename="../ui/MainMenu.qml" line="389"/>
         <source>Settings</source>
         <translation type="unfinished">Instellingen</translation>
     </message>
@@ -6920,17 +6925,17 @@ Gebruik een timeout waarde die groter of gelijk is dan 10 ms.</translation>
         <translation>Type</translation>
     </message>
     <message>
-        <location filename="../ui/thingconfiguration/NewThingPage.qml" line="182"/>
+        <location filename="../ui/thingconfiguration/NewThingPage.qml" line="183"/>
         <source>Looking for something else?</source>
         <translation>Zoek je iets anders?</translation>
     </message>
     <message>
-        <location filename="../ui/thingconfiguration/NewThingPage.qml" line="183"/>
+        <location filename="../ui/thingconfiguration/NewThingPage.qml" line="184"/>
         <source>Try to install more plugins.</source>
         <translation>Probeer meer plugins te installeren.</translation>
     </message>
     <message>
-        <location filename="../ui/thingconfiguration/NewThingPage.qml" line="185"/>
+        <location filename="../ui/thingconfiguration/NewThingPage.qml" line="186"/>
         <source>Install plugins</source>
         <translation>Installeer plugins</translation>
     </message>
@@ -7195,342 +7200,357 @@ Gebruik een timeout waarde die groter of gelijk is dan 10 ms.</translation>
 <context>
     <name>Nymea</name>
     <message>
-        <location filename="../ui/Nymea.qml" line="196"/>
+        <location filename="../ui/Nymea.qml" line="197"/>
         <source>Lighting</source>
         <translation>Verlichting</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="198"/>
+        <location filename="../ui/Nymea.qml" line="199"/>
         <source>Weather</source>
         <translation>Weer</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="200"/>
+        <location filename="../ui/Nymea.qml" line="201"/>
         <source>Sensors</source>
         <translation>Sensoren</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="202"/>
+        <location filename="../ui/Nymea.qml" line="203"/>
         <source>Media</source>
         <translation>Media</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="205"/>
+        <location filename="../ui/Nymea.qml" line="206"/>
         <source>Switches</source>
         <translation>Schakelaars</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="207"/>
+        <location filename="../ui/Nymea.qml" line="208"/>
         <source>Gateways</source>
         <translation>Gateways</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="209"/>
+        <location filename="../ui/Nymea.qml" line="210"/>
         <source>Notifications</source>
         <translation>Meldingen</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="211"/>
+        <location filename="../ui/Nymea.qml" line="212"/>
         <source>Temperature</source>
         <translation>Temperatuur</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="213"/>
+        <location filename="../ui/Nymea.qml" line="214"/>
         <source>Humidity</source>
         <translation>Luchtvochtigheid</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="215"/>
+        <location filename="../ui/Nymea.qml" line="216"/>
         <source>Pressure</source>
         <translation>Druk</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="217"/>
+        <location filename="../ui/Nymea.qml" line="218"/>
         <source>Noise level</source>
         <translation>Geluidsniveau</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="221"/>
+        <location filename="../ui/Nymea.qml" line="222"/>
         <source>CO2 level</source>
         <translation>CO2 niveau</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="229"/>
+        <location filename="../ui/Nymea.qml" line="230"/>
         <source>Incoming Events</source>
         <translation>Inkomende gebeurtenissen</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="231"/>
+        <location filename="../ui/Nymea.qml" line="232"/>
         <source>Events</source>
         <translation>Gebeurtenissen</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="234"/>
+        <location filename="../ui/Nymea.qml" line="235"/>
         <source>Shutters</source>
         <translation>Shutters</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="237"/>
+        <location filename="../ui/Nymea.qml" line="238"/>
         <source>Blinds</source>
         <translation>Jaloezieën</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="240"/>
+        <location filename="../ui/Nymea.qml" line="241"/>
         <source>Awnings</source>
         <translation>Zonneschermen</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="244"/>
+        <location filename="../ui/Nymea.qml" line="245"/>
         <source>Access control</source>
         <translation>Toegangscontrole</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="252"/>
+        <location filename="../ui/Nymea.qml" line="253"/>
         <source>Smart meters</source>
         <translation>Slimme meters</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="267"/>
+        <location filename="../ui/Nymea.qml" line="268"/>
         <source>Power sockets</source>
         <translation>Stopcontacten</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="292"/>
+        <location filename="../ui/Nymea.qml" line="293"/>
         <source>Home appliances</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="294"/>
+        <location filename="../ui/Nymea.qml" line="295"/>
+        <source>Tariffs and export payments</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/Nymea.qml" line="297"/>
+        <source>Batteries</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/Nymea.qml" line="299"/>
+        <source>Solar inverters</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/Nymea.qml" line="301"/>
         <source>Uncategorized</source>
         <translation>Niet gecategoriseerd</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="547"/>
+        <location filename="../ui/Nymea.qml" line="554"/>
         <source>light</source>
         <extracomment>Select ...</extracomment>
         <translation>lamp</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="550"/>
+        <location filename="../ui/Nymea.qml" line="557"/>
         <source>sensor</source>
         <extracomment>Select ...</extracomment>
         <translation>sensor</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="553"/>
+        <location filename="../ui/Nymea.qml" line="560"/>
         <source>battery powered thing</source>
         <extracomment>Select ...</extracomment>
         <translation>ding met een batterij</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="556"/>
+        <location filename="../ui/Nymea.qml" line="563"/>
         <source>connectable thing</source>
         <extracomment>Select ...</extracomment>
         <translation>verbindbaar ding</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="568"/>
+        <location filename="../ui/Nymea.qml" line="575"/>
         <source>switchable thing</source>
         <extracomment>Select ...</extracomment>
         <translation>ding dat aan en uit kan</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="571"/>
+        <location filename="../ui/Nymea.qml" line="578"/>
         <source>daylight sensor</source>
         <extracomment>Select ...</extracomment>
         <translation>daglichtsensor</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="574"/>
+        <location filename="../ui/Nymea.qml" line="581"/>
         <source>presence sensor</source>
         <extracomment>Select ...</extracomment>
         <translation>aanwezigheidssensor</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="269"/>
+        <location filename="../ui/Nymea.qml" line="270"/>
         <source>Doorbells</source>
         <translation>Deurbellen</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="580"/>
+        <location filename="../ui/Nymea.qml" line="587"/>
         <source>doorbell</source>
         <extracomment>Select ...</extracomment>
         <translation>deurbel</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="583"/>
+        <location filename="../ui/Nymea.qml" line="590"/>
         <source>alert</source>
         <extracomment>Select ...</extracomment>
         <translation>waarschuwing</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="588"/>
+        <location filename="../ui/Nymea.qml" line="595"/>
         <source>button</source>
         <extracomment>Select ...</extracomment>
         <translation>knop</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="591"/>
+        <location filename="../ui/Nymea.qml" line="598"/>
         <source>access control</source>
         <extracomment>Select ...</extracomment>
         <translation>toegangscontrole</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="598"/>
+        <location filename="../ui/Nymea.qml" line="605"/>
         <source>smart meter</source>
         <extracomment>Select ...</extracomment>
         <translation>slimme meter</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="603"/>
+        <location filename="../ui/Nymea.qml" line="610"/>
         <source>media player</source>
         <extracomment>Select ...</extracomment>
         <translation>mediaspeler</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="246"/>
+        <location filename="../ui/Nymea.qml" line="247"/>
         <source>Fingerprint reader</source>
         <translation>vingerafdruklezer</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="606"/>
+        <location filename="../ui/Nymea.qml" line="613"/>
         <source>moisture sensor</source>
         <extracomment>Select ...</extracomment>
         <translation>vochtigheidssensor</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="609"/>
+        <location filename="../ui/Nymea.qml" line="616"/>
         <source>thing to notify</source>
         <extracomment>Select ...</extracomment>
         <translation>ding voor meldingen</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="242"/>
+        <location filename="../ui/Nymea.qml" line="243"/>
         <source>Garage doors</source>
         <translation>Garagedeuren</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="254"/>
+        <location filename="../ui/Nymea.qml" line="255"/>
         <source>Heating</source>
         <translation>Verwarming</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="271"/>
+        <location filename="../ui/Nymea.qml" line="272"/>
         <source>Accounts</source>
         <translation>Accounts</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="273"/>
+        <location filename="../ui/Nymea.qml" line="274"/>
         <source>Smartlocks</source>
         <translation>Slimme sloten</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="612"/>
+        <location filename="../ui/Nymea.qml" line="619"/>
         <source>smartlock</source>
         <extracomment>Select ...</extracomment>
         <translation>slim slot</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="275"/>
+        <location filename="../ui/Nymea.qml" line="276"/>
         <source>Irrigation</source>
         <translation>Irrigatie</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="277"/>
+        <location filename="../ui/Nymea.qml" line="278"/>
         <source>Ventilation</source>
         <translation>Ventilatie</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="562"/>
+        <location filename="../ui/Nymea.qml" line="569"/>
         <source>irrigation</source>
         <extracomment>Select ...</extracomment>
         <translation>irrigatie</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="565"/>
+        <location filename="../ui/Nymea.qml" line="572"/>
         <source>ventilation</source>
         <extracomment>Select ...</extracomment>
         <translation>ventilatie</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="258"/>
+        <location filename="../ui/Nymea.qml" line="259"/>
         <source>Thermostats</source>
         <translation>Thermostaten</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="279"/>
+        <location filename="../ui/Nymea.qml" line="280"/>
         <source>Barcode scanners</source>
         <translation>Streepjescode scanners</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="281"/>
+        <location filename="../ui/Nymea.qml" line="282"/>
         <source>Cleaning robots</source>
         <translation>Schoonmaakrobots</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="219"/>
+        <location filename="../ui/Nymea.qml" line="220"/>
         <source>CO level</source>
         <translation>CO niveau</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="225"/>
+        <location filename="../ui/Nymea.qml" line="226"/>
         <source>Flammable gas level</source>
         <translation>Gasniveau (brandgevaar)</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="256"/>
+        <location filename="../ui/Nymea.qml" line="257"/>
         <source>Cooling</source>
         <translation>Koeling</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="283"/>
+        <location filename="../ui/Nymea.qml" line="284"/>
         <source>Electric cars</source>
         <translation>Elektrische auto&apos;s</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="227"/>
+        <location filename="../ui/Nymea.qml" line="228"/>
         <source>VOC level</source>
         <translation>VOC niveau</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="223"/>
+        <location filename="../ui/Nymea.qml" line="224"/>
         <source>Nitrogen dioxide level</source>
         <translation>Stikstofdioxide niveau</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="577"/>
+        <location filename="../ui/Nymea.qml" line="584"/>
         <source>vibration sensor</source>
         <extracomment>Select ...</extracomment>
         <translation>trillingssensor</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="285"/>
+        <location filename="../ui/Nymea.qml" line="286"/>
         <source>Door/Window sensors</source>
         <translation>Deur-/raamsensor</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="287"/>
+        <location filename="../ui/Nymea.qml" line="288"/>
         <source>Ozone sensors</source>
         <translation>Ozonsensor</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="263"/>
+        <location filename="../ui/Nymea.qml" line="264"/>
         <source>EV chargers</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="265"/>
+        <location filename="../ui/Nymea.qml" line="266"/>
         <source>Valves</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="559"/>
+        <location filename="../ui/Nymea.qml" line="566"/>
         <source>valve</source>
         <extracomment>Select ...</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="618"/>
+        <location filename="../ui/Nymea.qml" line="625"/>
         <source>EV charger</source>
         <extracomment>Select ...</extracomment>
         <translation type="unfinished">EV oplader</translation>
@@ -8840,22 +8860,22 @@ Wil je doorgaan?</translation>
 <context>
     <name>RootItem</name>
     <message>
-        <location filename="../ui/RootItem.qml" line="702"/>
+        <location filename="../ui/RootItem.qml" line="711"/>
         <source>Connection error</source>
         <translation>Verbindingsfout</translation>
     </message>
     <message>
-        <location filename="../ui/RootItem.qml" line="715"/>
+        <location filename="../ui/RootItem.qml" line="724"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../ui/RootItem.qml" line="708"/>
+        <location filename="../ui/RootItem.qml" line="717"/>
         <source>The version of the %1 system you are trying to connect to is too old. This app requires at least API version %2 but this %1 system only supports API version %3. Please update your %1 system.</source>
         <translation>De versie van het %1 systeem waar je mee probeert te verbinden, is te oud. Deze app vereist ten minste API versie %2, maar dit %1 systeem ondersteunt alleen API versie %3. Werk je %1 systeem bij voordat je verder gaat.</translation>
     </message>
     <message>
-        <location filename="../ui/RootItem.qml" line="709"/>
+        <location filename="../ui/RootItem.qml" line="718"/>
         <source>The version of the %1 system you are trying to connect to is too new. This app supports only up to API version %2 but this %1 system provides API version %3. Please update %4.</source>
         <translation>De versie van het %1 systeem waar je mee probeert te verbinden, is te nieuw. Deze app ondersteunt maximaal API versie %2, maar dit %1 systeem gebruikt API versie %3. Werk %4 bij voordat je verder gaat.</translation>
     </message>
@@ -9658,37 +9678,37 @@ Wil je doorgaan?</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/thingconfiguration/SetupWizard.qml" line="649"/>
+        <location filename="../ui/thingconfiguration/SetupWizard.qml" line="666"/>
         <source>Thing reconfigured!</source>
         <translation>Ding opnieuw ingesteld!</translation>
     </message>
     <message>
-        <location filename="../ui/thingconfiguration/SetupWizard.qml" line="649"/>
+        <location filename="../ui/thingconfiguration/SetupWizard.qml" line="666"/>
         <source>Thing added!</source>
         <translation>Ding toegevoegd!</translation>
     </message>
     <message>
-        <location filename="../ui/thingconfiguration/SetupWizard.qml" line="649"/>
+        <location filename="../ui/thingconfiguration/SetupWizard.qml" line="666"/>
         <source>Uh oh</source>
         <translation>Oeps</translation>
     </message>
     <message>
-        <location filename="../ui/thingconfiguration/SetupWizard.qml" line="657"/>
+        <location filename="../ui/thingconfiguration/SetupWizard.qml" line="674"/>
         <source>All done. You can now start using %1.</source>
         <translation>Klaar! Je kunt nu beginnen met het gebruiken van %1.</translation>
     </message>
     <message>
-        <location filename="../ui/thingconfiguration/SetupWizard.qml" line="657"/>
+        <location filename="../ui/thingconfiguration/SetupWizard.qml" line="674"/>
         <source>Something went wrong setting up this thing...</source>
         <translation>Er ging iets fout bij het instellen van dit ding...</translation>
     </message>
     <message>
-        <location filename="../ui/thingconfiguration/SetupWizard.qml" line="672"/>
+        <location filename="../ui/thingconfiguration/SetupWizard.qml" line="689"/>
         <source>Retry</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/thingconfiguration/SetupWizard.qml" line="683"/>
+        <location filename="../ui/thingconfiguration/SetupWizard.qml" line="700"/>
         <source>Ok</source>
         <translation>OK</translation>
     </message>
@@ -9726,7 +9746,7 @@ Wil je doorgaan?</translation>
         <location filename="../ui/thingconfiguration/SetupWizard.qml" line="358"/>
         <location filename="../ui/thingconfiguration/SetupWizard.qml" line="483"/>
         <location filename="../ui/thingconfiguration/SetupWizard.qml" line="538"/>
-        <location filename="../ui/thingconfiguration/SetupWizard.qml" line="629"/>
+        <location filename="../ui/thingconfiguration/SetupWizard.qml" line="646"/>
         <source>Reconfigure %1</source>
         <translation>Stel %1 opnieuw in</translation>
     </message>
@@ -9734,7 +9754,7 @@ Wil je doorgaan?</translation>
         <location filename="../ui/thingconfiguration/SetupWizard.qml" line="358"/>
         <location filename="../ui/thingconfiguration/SetupWizard.qml" line="483"/>
         <location filename="../ui/thingconfiguration/SetupWizard.qml" line="538"/>
-        <location filename="../ui/thingconfiguration/SetupWizard.qml" line="629"/>
+        <location filename="../ui/thingconfiguration/SetupWizard.qml" line="646"/>
         <source>Set up %1</source>
         <translation>Stel %1 in</translation>
     </message>

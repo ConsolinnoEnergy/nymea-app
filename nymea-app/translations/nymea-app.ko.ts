@@ -2112,12 +2112,17 @@
 <context>
     <name>DeviceDetailsPage</name>
     <message>
-        <location filename="../ui/devicepages/DeviceDetailsPage.qml" line="62"/>
+        <location filename="../ui/devicepages/DeviceDetailsPage.qml" line="63"/>
+        <source>Serial number</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/devicepages/DeviceDetailsPage.qml" line="91"/>
         <source>States</source>
         <translation>상태</translation>
     </message>
     <message>
-        <location filename="../ui/devicepages/DeviceDetailsPage.qml" line="64"/>
+        <location filename="../ui/devicepages/DeviceDetailsPage.qml" line="93"/>
         <source>Events</source>
         <translation>이벤트</translation>
     </message>
@@ -3521,12 +3526,12 @@ Please try again.</source>
         <translation>이벤트</translation>
     </message>
     <message>
-        <location filename="../ui/devicepages/GenericThingPage.qml" line="441"/>
+        <location filename="../ui/devicepages/GenericThingPage.qml" line="447"/>
         <source>Cancel</source>
         <translation>취소</translation>
     </message>
     <message>
-        <location filename="../ui/devicepages/GenericThingPage.qml" line="446"/>
+        <location filename="../ui/devicepages/GenericThingPage.qml" line="452"/>
         <source>OK</source>
         <translation>확인</translation>
     </message>
@@ -5252,32 +5257,32 @@ Please try again.</source>
         <translation>기록 보기</translation>
     </message>
     <message>
-        <location filename="../ui/system/LogViewerPage.qml" line="113"/>
+        <location filename="../ui/system/LogViewerPage.qml" line="115"/>
         <source>Terminated by system</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/system/LogViewerPage.qml" line="115"/>
+        <location filename="../ui/system/LogViewerPage.qml" line="117"/>
         <source>Application quit</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/system/LogViewerPage.qml" line="117"/>
+        <location filename="../ui/system/LogViewerPage.qml" line="119"/>
         <source>Application error</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/system/LogViewerPage.qml" line="119"/>
+        <location filename="../ui/system/LogViewerPage.qml" line="121"/>
         <source>Unknown reason</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/system/LogViewerPage.qml" line="158"/>
+        <location filename="../ui/system/LogViewerPage.qml" line="161"/>
         <source>Started</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/system/LogViewerPage.qml" line="160"/>
+        <location filename="../ui/system/LogViewerPage.qml" line="163"/>
         <source>Stopped</source>
         <translation type="unfinished"></translation>
     </message>
@@ -5290,42 +5295,42 @@ Please try again.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/system/LogViewerPagePre18.qml" line="143"/>
+        <location filename="../ui/system/LogViewerPagePre18.qml" line="145"/>
         <source>%1 Server</source>
         <translation>%1 서버</translation>
     </message>
     <message>
-        <location filename="../ui/system/LogViewerPagePre18.qml" line="162"/>
+        <location filename="../ui/system/LogViewerPagePre18.qml" line="165"/>
         <source>System started</source>
         <translation>시스템 시작</translation>
     </message>
     <message>
-        <location filename="../ui/system/LogViewerPagePre18.qml" line="170"/>
+        <location filename="../ui/system/LogViewerPagePre18.qml" line="173"/>
         <source>Rule triggered</source>
         <translation>규칙 작동됨</translation>
     </message>
     <message>
-        <location filename="../ui/system/LogViewerPagePre18.qml" line="172"/>
+        <location filename="../ui/system/LogViewerPagePre18.qml" line="175"/>
         <source>Actions executed</source>
         <translation>실행된 동작</translation>
     </message>
     <message>
-        <location filename="../ui/system/LogViewerPagePre18.qml" line="174"/>
+        <location filename="../ui/system/LogViewerPagePre18.qml" line="177"/>
         <source>Rule active</source>
         <translation>규칙 활성</translation>
     </message>
     <message>
-        <location filename="../ui/system/LogViewerPagePre18.qml" line="174"/>
+        <location filename="../ui/system/LogViewerPagePre18.qml" line="177"/>
         <source>Rule inactive</source>
         <translation>규칙 사용 안 함</translation>
     </message>
     <message>
-        <location filename="../ui/system/LogViewerPagePre18.qml" line="176"/>
+        <location filename="../ui/system/LogViewerPagePre18.qml" line="179"/>
         <source>Exit actions executed</source>
         <translation>실행된 작업 종료</translation>
     </message>
     <message>
-        <location filename="../ui/system/LogViewerPagePre18.qml" line="178"/>
+        <location filename="../ui/system/LogViewerPagePre18.qml" line="181"/>
         <source>Enabled changed</source>
         <translation>사용 가능 변경됨</translation>
     </message>
@@ -5619,52 +5624,52 @@ Please try again.</source>
 <context>
     <name>MainMenu</name>
     <message>
-        <location filename="../ui/MainMenu.qml" line="347"/>
+        <location filename="../ui/MainMenu.qml" line="348"/>
         <source>Configure things</source>
         <translation>사물(장치) 구성</translation>
     </message>
     <message>
-        <location filename="../ui/MainMenu.qml" line="361"/>
+        <location filename="../ui/MainMenu.qml" line="362"/>
         <source>Magic</source>
         <translation>마술</translation>
     </message>
     <message>
-        <location filename="../ui/MainMenu.qml" line="375"/>
+        <location filename="../ui/MainMenu.qml" line="376"/>
         <source>Configure main view</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/MainMenu.qml" line="140"/>
+        <location filename="../ui/MainMenu.qml" line="141"/>
         <source>New connection</source>
         <translation>새 연결</translation>
     </message>
     <message>
-        <location filename="../ui/MainMenu.qml" line="224"/>
+        <location filename="../ui/MainMenu.qml" line="225"/>
         <source>Remove connection?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/MainMenu.qml" line="225"/>
+        <location filename="../ui/MainMenu.qml" line="226"/>
         <source>Are you sure you want to &lt;b&gt;remove&lt;/b&gt; the connection to &lt;b&gt;“%1“&lt;/b&gt;?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/MainMenu.qml" line="229"/>
+        <location filename="../ui/MainMenu.qml" line="230"/>
         <source>Remove</source>
         <translation type="unfinished">제거</translation>
     </message>
     <message>
-        <location filename="../ui/MainMenu.qml" line="233"/>
+        <location filename="../ui/MainMenu.qml" line="234"/>
         <source>Cancel</source>
         <translation type="unfinished">취소</translation>
     </message>
     <message>
-        <location filename="../ui/MainMenu.qml" line="317"/>
+        <location filename="../ui/MainMenu.qml" line="318"/>
         <source>Set up another...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/MainMenu.qml" line="388"/>
+        <location filename="../ui/MainMenu.qml" line="389"/>
         <source>Settings</source>
         <translation type="unfinished">설정</translation>
     </message>
@@ -6891,17 +6896,17 @@ Use a timeout value greater or equal to 10 ms.</source>
         <translation>유형</translation>
     </message>
     <message>
-        <location filename="../ui/thingconfiguration/NewThingPage.qml" line="182"/>
+        <location filename="../ui/thingconfiguration/NewThingPage.qml" line="183"/>
         <source>Looking for something else?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/thingconfiguration/NewThingPage.qml" line="183"/>
+        <location filename="../ui/thingconfiguration/NewThingPage.qml" line="184"/>
         <source>Try to install more plugins.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/thingconfiguration/NewThingPage.qml" line="185"/>
+        <location filename="../ui/thingconfiguration/NewThingPage.qml" line="186"/>
         <source>Install plugins</source>
         <translation type="unfinished"></translation>
     </message>
@@ -7166,342 +7171,357 @@ Use a timeout value greater or equal to 10 ms.</source>
 <context>
     <name>Nymea</name>
     <message>
-        <location filename="../ui/Nymea.qml" line="196"/>
+        <location filename="../ui/Nymea.qml" line="197"/>
         <source>Lighting</source>
         <translation>전등(조명)</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="198"/>
+        <location filename="../ui/Nymea.qml" line="199"/>
         <source>Weather</source>
         <translation>날씨</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="200"/>
+        <location filename="../ui/Nymea.qml" line="201"/>
         <source>Sensors</source>
         <translation>센서</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="202"/>
+        <location filename="../ui/Nymea.qml" line="203"/>
         <source>Media</source>
         <translation>미디어</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="205"/>
+        <location filename="../ui/Nymea.qml" line="206"/>
         <source>Switches</source>
         <translation>스위치</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="207"/>
+        <location filename="../ui/Nymea.qml" line="208"/>
         <source>Gateways</source>
         <translation>문</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="209"/>
+        <location filename="../ui/Nymea.qml" line="210"/>
         <source>Notifications</source>
         <translation>알림</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="211"/>
+        <location filename="../ui/Nymea.qml" line="212"/>
         <source>Temperature</source>
         <translation>온도</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="213"/>
+        <location filename="../ui/Nymea.qml" line="214"/>
         <source>Humidity</source>
         <translation>습도</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="215"/>
+        <location filename="../ui/Nymea.qml" line="216"/>
         <source>Pressure</source>
         <translation>압력</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="217"/>
+        <location filename="../ui/Nymea.qml" line="218"/>
         <source>Noise level</source>
         <translation>소음 측정</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="221"/>
+        <location filename="../ui/Nymea.qml" line="222"/>
         <source>CO2 level</source>
         <translation>CO2 측정</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="229"/>
+        <location filename="../ui/Nymea.qml" line="230"/>
         <source>Incoming Events</source>
         <translation>수신되는 이벤트</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="231"/>
+        <location filename="../ui/Nymea.qml" line="232"/>
         <source>Events</source>
         <translation>이벤트</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="234"/>
+        <location filename="../ui/Nymea.qml" line="235"/>
         <source>Shutters</source>
         <translation>셔터</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="237"/>
+        <location filename="../ui/Nymea.qml" line="238"/>
         <source>Blinds</source>
         <translation>블라인드</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="240"/>
+        <location filename="../ui/Nymea.qml" line="241"/>
         <source>Awnings</source>
         <translation>차양막</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="244"/>
+        <location filename="../ui/Nymea.qml" line="245"/>
         <source>Access control</source>
         <translation>출입통제(방범)</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="252"/>
+        <location filename="../ui/Nymea.qml" line="253"/>
         <source>Smart meters</source>
         <translation>스마트 미터</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="267"/>
+        <location filename="../ui/Nymea.qml" line="268"/>
         <source>Power sockets</source>
         <translation>전원 소켓</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="292"/>
+        <location filename="../ui/Nymea.qml" line="293"/>
         <source>Home appliances</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="294"/>
+        <location filename="../ui/Nymea.qml" line="295"/>
+        <source>Tariffs and export payments</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/Nymea.qml" line="297"/>
+        <source>Batteries</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/Nymea.qml" line="299"/>
+        <source>Solar inverters</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../ui/Nymea.qml" line="301"/>
         <source>Uncategorized</source>
         <translation>다른 분류</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="547"/>
+        <location filename="../ui/Nymea.qml" line="554"/>
         <source>light</source>
         <extracomment>Select ...</extracomment>
         <translation>빛</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="550"/>
+        <location filename="../ui/Nymea.qml" line="557"/>
         <source>sensor</source>
         <extracomment>Select ...</extracomment>
         <translation>센서</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="553"/>
+        <location filename="../ui/Nymea.qml" line="560"/>
         <source>battery powered thing</source>
         <extracomment>Select ...</extracomment>
         <translation>배터리로 작동하는 것</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="556"/>
+        <location filename="../ui/Nymea.qml" line="563"/>
         <source>connectable thing</source>
         <extracomment>Select ...</extracomment>
         <translation>연결 가능한 것</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="568"/>
+        <location filename="../ui/Nymea.qml" line="575"/>
         <source>switchable thing</source>
         <extracomment>Select ...</extracomment>
         <translation>스위치 있는 것</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="571"/>
+        <location filename="../ui/Nymea.qml" line="578"/>
         <source>daylight sensor</source>
         <extracomment>Select ...</extracomment>
         <translation>일광 센서</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="574"/>
+        <location filename="../ui/Nymea.qml" line="581"/>
         <source>presence sensor</source>
         <extracomment>Select ...</extracomment>
         <translation>움직임 감지 센서</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="269"/>
+        <location filename="../ui/Nymea.qml" line="270"/>
         <source>Doorbells</source>
         <translation>초인종</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="580"/>
+        <location filename="../ui/Nymea.qml" line="587"/>
         <source>doorbell</source>
         <extracomment>Select ...</extracomment>
         <translation>초인종</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="583"/>
+        <location filename="../ui/Nymea.qml" line="590"/>
         <source>alert</source>
         <extracomment>Select ...</extracomment>
         <translation>경보</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="588"/>
+        <location filename="../ui/Nymea.qml" line="595"/>
         <source>button</source>
         <extracomment>Select ...</extracomment>
         <translation>버튼</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="591"/>
+        <location filename="../ui/Nymea.qml" line="598"/>
         <source>access control</source>
         <extracomment>Select ...</extracomment>
         <translation>액세스 제어</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="598"/>
+        <location filename="../ui/Nymea.qml" line="605"/>
         <source>smart meter</source>
         <extracomment>Select ...</extracomment>
         <translation>스마트 미터</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="603"/>
+        <location filename="../ui/Nymea.qml" line="610"/>
         <source>media player</source>
         <extracomment>Select ...</extracomment>
         <translation>미디어 플레이어</translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="246"/>
+        <location filename="../ui/Nymea.qml" line="247"/>
         <source>Fingerprint reader</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="606"/>
+        <location filename="../ui/Nymea.qml" line="613"/>
         <source>moisture sensor</source>
         <extracomment>Select ...</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="609"/>
+        <location filename="../ui/Nymea.qml" line="616"/>
         <source>thing to notify</source>
         <extracomment>Select ...</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="242"/>
+        <location filename="../ui/Nymea.qml" line="243"/>
         <source>Garage doors</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="254"/>
+        <location filename="../ui/Nymea.qml" line="255"/>
         <source>Heating</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="271"/>
+        <location filename="../ui/Nymea.qml" line="272"/>
         <source>Accounts</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="273"/>
+        <location filename="../ui/Nymea.qml" line="274"/>
         <source>Smartlocks</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="612"/>
+        <location filename="../ui/Nymea.qml" line="619"/>
         <source>smartlock</source>
         <extracomment>Select ...</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="275"/>
+        <location filename="../ui/Nymea.qml" line="276"/>
         <source>Irrigation</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="277"/>
+        <location filename="../ui/Nymea.qml" line="278"/>
         <source>Ventilation</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="562"/>
+        <location filename="../ui/Nymea.qml" line="569"/>
         <source>irrigation</source>
         <extracomment>Select ...</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="565"/>
+        <location filename="../ui/Nymea.qml" line="572"/>
         <source>ventilation</source>
         <extracomment>Select ...</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="258"/>
+        <location filename="../ui/Nymea.qml" line="259"/>
         <source>Thermostats</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="279"/>
+        <location filename="../ui/Nymea.qml" line="280"/>
         <source>Barcode scanners</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="281"/>
+        <location filename="../ui/Nymea.qml" line="282"/>
         <source>Cleaning robots</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="219"/>
+        <location filename="../ui/Nymea.qml" line="220"/>
         <source>CO level</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="225"/>
+        <location filename="../ui/Nymea.qml" line="226"/>
         <source>Flammable gas level</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="256"/>
+        <location filename="../ui/Nymea.qml" line="257"/>
         <source>Cooling</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="283"/>
+        <location filename="../ui/Nymea.qml" line="284"/>
         <source>Electric cars</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="227"/>
+        <location filename="../ui/Nymea.qml" line="228"/>
         <source>VOC level</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="223"/>
+        <location filename="../ui/Nymea.qml" line="224"/>
         <source>Nitrogen dioxide level</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="577"/>
+        <location filename="../ui/Nymea.qml" line="584"/>
         <source>vibration sensor</source>
         <extracomment>Select ...</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="285"/>
+        <location filename="../ui/Nymea.qml" line="286"/>
         <source>Door/Window sensors</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="287"/>
+        <location filename="../ui/Nymea.qml" line="288"/>
         <source>Ozone sensors</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="263"/>
+        <location filename="../ui/Nymea.qml" line="264"/>
         <source>EV chargers</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="265"/>
+        <location filename="../ui/Nymea.qml" line="266"/>
         <source>Valves</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="559"/>
+        <location filename="../ui/Nymea.qml" line="566"/>
         <source>valve</source>
         <extracomment>Select ...</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/Nymea.qml" line="618"/>
+        <location filename="../ui/Nymea.qml" line="625"/>
         <source>EV charger</source>
         <extracomment>Select ...</extracomment>
         <translation type="unfinished">EV 충전기</translation>
@@ -8810,22 +8830,22 @@ Do you want to proceed?</source>
 <context>
     <name>RootItem</name>
     <message>
-        <location filename="../ui/RootItem.qml" line="702"/>
+        <location filename="../ui/RootItem.qml" line="711"/>
         <source>Connection error</source>
         <translation>연결 오류</translation>
     </message>
     <message>
-        <location filename="../ui/RootItem.qml" line="715"/>
+        <location filename="../ui/RootItem.qml" line="724"/>
         <source>OK</source>
         <translation>확인</translation>
     </message>
     <message>
-        <location filename="../ui/RootItem.qml" line="708"/>
+        <location filename="../ui/RootItem.qml" line="717"/>
         <source>The version of the %1 system you are trying to connect to is too old. This app requires at least API version %2 but this %1 system only supports API version %3. Please update your %1 system.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/RootItem.qml" line="709"/>
+        <location filename="../ui/RootItem.qml" line="718"/>
         <source>The version of the %1 system you are trying to connect to is too new. This app supports only up to API version %2 but this %1 system provides API version %3. Please update %4.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9627,37 +9647,37 @@ Do you want to proceed?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/thingconfiguration/SetupWizard.qml" line="649"/>
+        <location filename="../ui/thingconfiguration/SetupWizard.qml" line="666"/>
         <source>Thing reconfigured!</source>
         <translation>사물(장치)이 다시 구성 되었습니다!</translation>
     </message>
     <message>
-        <location filename="../ui/thingconfiguration/SetupWizard.qml" line="649"/>
+        <location filename="../ui/thingconfiguration/SetupWizard.qml" line="666"/>
         <source>Thing added!</source>
         <translation>사물(장치) 추가됨!</translation>
     </message>
     <message>
-        <location filename="../ui/thingconfiguration/SetupWizard.qml" line="649"/>
+        <location filename="../ui/thingconfiguration/SetupWizard.qml" line="666"/>
         <source>Uh oh</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../ui/thingconfiguration/SetupWizard.qml" line="657"/>
+        <location filename="../ui/thingconfiguration/SetupWizard.qml" line="674"/>
         <source>All done. You can now start using %1.</source>
         <translation>모두 마침. 이제 %1을(를) 사용할 수 있습니다.</translation>
     </message>
     <message>
-        <location filename="../ui/thingconfiguration/SetupWizard.qml" line="657"/>
+        <location filename="../ui/thingconfiguration/SetupWizard.qml" line="674"/>
         <source>Something went wrong setting up this thing...</source>
         <translation>뭔가 잘못 셋팅 된 것 같습니다.</translation>
     </message>
     <message>
-        <location filename="../ui/thingconfiguration/SetupWizard.qml" line="672"/>
+        <location filename="../ui/thingconfiguration/SetupWizard.qml" line="689"/>
         <source>Retry</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ui/thingconfiguration/SetupWizard.qml" line="683"/>
+        <location filename="../ui/thingconfiguration/SetupWizard.qml" line="700"/>
         <source>Ok</source>
         <translation>확인</translation>
     </message>
@@ -9695,7 +9715,7 @@ Do you want to proceed?</source>
         <location filename="../ui/thingconfiguration/SetupWizard.qml" line="358"/>
         <location filename="../ui/thingconfiguration/SetupWizard.qml" line="483"/>
         <location filename="../ui/thingconfiguration/SetupWizard.qml" line="538"/>
-        <location filename="../ui/thingconfiguration/SetupWizard.qml" line="629"/>
+        <location filename="../ui/thingconfiguration/SetupWizard.qml" line="646"/>
         <source>Reconfigure %1</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9703,7 +9723,7 @@ Do you want to proceed?</source>
         <location filename="../ui/thingconfiguration/SetupWizard.qml" line="358"/>
         <location filename="../ui/thingconfiguration/SetupWizard.qml" line="483"/>
         <location filename="../ui/thingconfiguration/SetupWizard.qml" line="538"/>
-        <location filename="../ui/thingconfiguration/SetupWizard.qml" line="629"/>
+        <location filename="../ui/thingconfiguration/SetupWizard.qml" line="646"/>
         <source>Set up %1</source>
         <translation type="unfinished"></translation>
     </message>

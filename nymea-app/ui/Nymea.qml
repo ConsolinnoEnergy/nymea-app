@@ -291,10 +291,14 @@ ApplicationWindow {
         case "smartdryer":
         case "smartwashingmachine":
             return qsTr("Home appliances");
-        case "uncategorized":
-            return qsTr("Uncategorized")
         case "tariffsandpayments":
             return qsTr("Tariffs and export payments");
+        case "battery":
+            return qsTr("Batteries");
+        case "solarinverter":
+            return qsTr("Solar inverters");
+        case "uncategorized":
+            return qsTr("Uncategorized")
         default:
             console.warn("interfaceToString unhandled interface:", name)
         }
