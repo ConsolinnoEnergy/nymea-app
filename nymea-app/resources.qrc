@@ -154,6 +154,7 @@
         <file>ui/system/WebServerSettingsPage.qml</file>
         <file>ui/system/WebServerConfigurationDialog.qml</file>
         <file>ui/system/DeveloperTools.qml</file>
+        <file>ui/system/WebInterfaceUrls.js</file>
         <file>ui/system/GeneralSettingsPage.qml</file>
         <file>ui/components/Imprint.qml</file>
         <file>ui/appsettings/LookAndFeelSettingsPage.qml</file>
@@ -269,6 +270,7 @@
         <file>ui/mainviews/energy/StatsBase.qml</file>
         <file>ui/mainviews/energy/EnergySettingsPage.qml</file>
         <file>ui/mainviews/energy/ConsumersPieChart.qml</file>
+        <file>ui/mainviews/energy/ConsumerColorPalette.qml</file>
         <file>ui/components/NymeaToolTip.qml</file>
         <file>ui/components/SettingsTile.qml</file>
         <file>ui/components/NymeaTextField.qml</file>
@@ -323,6 +325,7 @@
         <file>ui/customviews/MultiStateChart.qml</file>
         <file>ui/devicepages/DeviceDetailsPage.qml</file>
         <file>ui/system/WirelessNetworksFilterSettingsPage.qml</file>
+        <file>ui/system/NetworkSettingsFilterPage.qml</file>
         <file>ui/system/ServerLoggingCategoriesPage.qml</file>
         <file>ui/components/BackgroundFocusHandler.qml</file>
         <file>ui/components/LicenseInformationItem.qml</file>

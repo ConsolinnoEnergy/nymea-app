@@ -194,6 +194,8 @@ static QString deviceModelForMachineIdentifier(const QString &identifier)
 
 PlatformHelperIOS::PlatformHelperIOS(QObject *parent) : PlatformHelper(parent)
 {
+    disableShakeToEdit();
+
     QScreen *screen = qApp->primaryScreen();
     //screen->setOrientationUpdateMask(Qt::PortraitOrientation | Qt::LandscapeOrientation | Qt::InvertedPortraitOrientation | Qt::InvertedLandscapeOrientation);
     QObject::connect(screen, &QScreen::orientationChanged, qApp, [this](Qt::ScreenOrientation) {
