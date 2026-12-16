@@ -172,6 +172,7 @@ private:
     JsonRpcParser *m_parser = nullptr;
     int m_parserGeneration = 0;
     void resetParser();
+    void clearPendingReplies();
     QHash<QString, QString> m_cacheHashes;
     QVariantMap m_experiences;
     UserInfo::PermissionScopes m_permissionScopes = UserInfo::PermissionScopeNone;
