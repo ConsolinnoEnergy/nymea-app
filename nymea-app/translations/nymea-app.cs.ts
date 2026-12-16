@@ -2948,6 +2948,18 @@
         <source>Uncheck individual consumers to hide them from the energy charts.</source>
         <translation>Zrušte zaškrtnutí jednotlivých spotřebitelů, pro jejich skrytíi v zobrazeních spotřeby energie.</translation>
     </message>
+    <message>
+        <source>View settings</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>With a root meter, separately shown EV chargers remain visible in the energy view. This setting determines whether their power is also counted in the household total.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Include separate loads in household total</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>EnergyView</name>
@@ -6872,6 +6884,174 @@ Použijte hodnotu časového limitu větší nebo rovnou 10 ms.</translation>
     <message>
         <location filename="../ui/system/NetworkSettingsPage.qml" line="816"/>
         <source>Disconnecting this network interface may make this %1 system inaccessible from this app. If this interface is currently carrying your connection, you may lose access until another network path is available.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>NetworkManager</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>systemd-networkd</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 (not running)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Ethernet</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>WiFi</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Loopback</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bridge</source>
+        <translation type="unfinished">Most</translation>
+    </message>
+    <message>
+        <source>VLAN</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>TUN</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>TAP</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unknown type</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Down</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No carrier</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Dormant</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Carrier</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Degraded</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Routable</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Managed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Configured</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Network management</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Network interfaces</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No network interfaces reported by the system.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>All network interfaces are hidden by the filter.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No IPv4 address</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This network interface is no longer available.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Configuration</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Wired connection</source>
+        <translation type="unfinished">Kabelové připojení</translation>
+    </message>
+    <message>
+        <source>WiFi connection</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Interface</source>
+        <translation type="unfinished">Rozhraní</translation>
+    </message>
+    <message>
+        <source>Type</source>
+        <translation type="unfinished">Typ</translation>
+    </message>
+    <message>
+        <source>MAC address</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Administrative state</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Operational state</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Management</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>IPv4 addresses</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No IPv4 addresses</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>IPv6 addresses</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No IPv6 addresses</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Netmask %1</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -13110,6 +13290,29 @@ Toto prosím používejte pouze v případě, že jste si jisti tím co děláte
         <location filename="../ruletemplates/messages.h" line="67"/>
         <source>Set temperature while I&apos;m home</source>
         <translation>Nastav teplotu, když jsem doma</translation>
+    </message>
+</context>
+<context>
+    <name>NetworkSettingsFilterPage</name>
+    <message>
+        <source>Network settings options</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Show all network interfaces</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Loopback, bridge and unknown network interfaces are hidden otherwise</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Show dangerous options</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Show options to disable networking or WiFi and to disconnect network interfaces</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 </TS>

@@ -54,7 +54,7 @@
     <message>
         <location filename="../ui/mainviews/airconditioning/ACSettingsPage.qml" line="80"/>
         <source>Start with configuring your zones.</source>
-        <translation>Beginne damit Zonen einzurichten.</translation>
+        <translation>Beginne damit, Zonen einzurichten.</translation>
     </message>
     <message>
         <location filename="../ui/mainviews/airconditioning/ACSettingsPage.qml" line="82"/>
@@ -243,7 +243,7 @@
     <message>
         <location filename="../ui/system/AdvancedConnectionInterfacesPage.qml" line="85"/>
         <source>WebSocket server interfaces</source>
-        <translation>WebSocket server Schnittstellen</translation>
+        <translation>WebSocket Server Schnittstellen</translation>
     </message>
     <message>
         <location filename="../ui/system/AdvancedConnectionInterfacesPage.qml" line="134"/>
@@ -281,7 +281,7 @@
     <message>
         <location filename="../ui/mainviews/AirConditioningView.qml" line="105"/>
         <source>Start with configuring your zones.</source>
-        <translation>Beginne damit Zonen einzurichten.</translation>
+        <translation>Beginne damit, Zonen einzurichten.</translation>
     </message>
     <message>
         <location filename="../ui/mainviews/AirConditioningView.qml" line="107"/>
@@ -372,7 +372,7 @@
     <message>
         <location filename="../ui/utils/AirQualityIndex.qml" line="258"/>
         <source>Unhealthy for sensitive groups</source>
-        <translation>Ungesund für sensitive Gruppen</translation>
+        <translation>Ungesund für empfindliche Gruppen</translation>
     </message>
     <message>
         <location filename="../ui/utils/AirQualityIndex.qml" line="270"/>
@@ -588,7 +588,7 @@
     <message>
         <location filename="../ui/system/BackupSettingsPage.qml" line="599"/>
         <source>Number of backups to keep (Select 0 to keep all backups)</source>
-        <translation>Anzahl der Backup die behalten werden sollen (Stelle 0 ein um alle zu behalten)</translation>
+        <translation>Anzahl der Backups, die behalten werden sollen (Stelle 0 ein, um alle zu behalten)</translation>
     </message>
     <message>
         <location filename="../ui/system/BackupSettingsPage.qml" line="617"/>
@@ -709,7 +709,7 @@
     <message>
         <location filename="../ui/system/BackupSettingsPage.qml" line="907"/>
         <source>Do you really want to restore the backup file %1? All current settings will be removed and the server will reboot once finished.</source>
-        <translation>Möchten Sie die Sicherungsdatei %1 wirklich wiederherstellen? Alle aktuellen Einstellungen werden entfernt und der Server wird nach Abschluss des Vorgangs neu gestartet.</translation>
+        <translation>Möchtest du die Sicherungsdatei %1 wirklich wiederherstellen? Alle aktuellen Einstellungen werden entfernt und der Server wird nach Abschluss des Vorgangs neu gestartet.</translation>
     </message>
     <message>
         <location filename="../ui/system/BackupSettingsPage.qml" line="930"/>
@@ -719,7 +719,7 @@
     <message>
         <location filename="../ui/system/BackupSettingsPage.qml" line="931"/>
         <source>Do you really want to upload and restore the backup file %1? All current settings will be removed and the server will reboot once finished.</source>
-        <translation>Möchten Sie die Sicherungsdatei %1 wirklich hochladen und wiederherstellen? Alle aktuellen Einstellungen werden gelöscht und der Server wird nach Abschluss des Vorgangs neu gestartet.</translation>
+        <translation>Möchtest du die Sicherungsdatei %1 wirklich hochladen und wiederherstellen? Alle aktuellen Einstellungen werden gelöscht und der Server wird nach Abschluss des Vorgangs neu gestartet.</translation>
     </message>
     <message>
         <location filename="../ui/system/BackupSettingsPage.qml" line="54"/>
@@ -757,7 +757,7 @@
     <message>
         <location filename="../ui/devicepages/BarcodeScannerThingPage.qml" line="41"/>
         <source>Scan a code to see it appearing here.</source>
-        <translation>Scanne einen Code um ihn hier zu sehen.</translation>
+        <translation>Scanne einen Code, um ihn hier zu sehen.</translation>
     </message>
     <message>
         <location filename="../ui/devicepages/BarcodeScannerThingPage.qml" line="64"/>
@@ -896,7 +896,7 @@
         <location filename="../ui/devicepages/ButtonThingPage.qml" line="142"/>
         <location filename="../ui/devicepages/ButtonThingPage.qml" line="196"/>
         <source>Press a button on the switch to see logs appearing here.</source>
-        <translation>Drücke einen Knopf auf dem Schalter um die Ereignisse hier anzuzeigen.</translation>
+        <translation>Drücke einen Knopf auf dem Schalter, um die Ereignisse hier anzuzeigen.</translation>
     </message>
 </context>
 <context>
@@ -1329,12 +1329,12 @@
     <message>
         <location filename="../ui/connection/ConnectionWizard.qml" line="91"/>
         <source>In order to use nymea, you will need to install nymea:core on a computer in your network. This can be a Raspberry Pi or any generic Linux computer.</source>
-        <translation>Um nymea zu nutzen wird eine nymea:core Installation auf einem Computer in Deinem Netzwerk benötigt. Dies könnte ein Raspberry Pi oder ein normaler Linux PC sein.</translation>
+        <translation>Um nymea zu nutzen, wird eine nymea:core Installation auf einem Computer in deinem Netzwerk benötigt. Dies könnte ein Raspberry Pi oder ein normaler Linux PC sein.</translation>
     </message>
     <message>
         <location filename="../ui/connection/ConnectionWizard.qml" line="99"/>
         <source>Please follow the installation instructions on %1 to install a nymea system.</source>
-        <translation>Bitte befolge die Installationsanweisungen unter %1 um ein nymea System zu installieren.</translation>
+        <translation>Bitte befolge die Installationsanweisungen unter %1, um ein nymea System zu installieren.</translation>
     </message>
     <message>
         <location filename="../ui/connection/ConnectionWizard.qml" line="111"/>
@@ -1395,7 +1395,7 @@
     <message>
         <location filename="../ui/connection/ConnectionWizard.qml" line="230"/>
         <source>Please wait while your nymea system is being discovered.</source>
-        <translation>Bitte warte einen Moment während nach deinem nymea System gesucht wird.</translation>
+        <translation>Bitte warte einen Moment, während nach deinem nymea System gesucht wird.</translation>
     </message>
     <message>
         <location filename="../ui/connection/ConnectionWizard.qml" line="295"/>
@@ -1415,7 +1415,7 @@
     <message>
         <location filename="../ui/connection/ConnectionWizard.qml" line="345"/>
         <source>Connect the nymea system to your network using an ethernet cable and turn it on.</source>
-        <translation>Benutze ein Netzwerkkabel um Dein nymea System zu verbinden und Schalte es dann ein.</translation>
+        <translation>Benutze ein Netzwerkkabel, um dein nymea System zu verbinden und schalte es dann ein.</translation>
     </message>
     <message>
         <location filename="../ui/connection/ConnectionWizard.qml" line="365"/>
@@ -1425,7 +1425,7 @@
     <message>
         <location filename="../ui/connection/ConnectionWizard.qml" line="366"/>
         <source>Turn the nymea system on by connecting the power cable and wait for it to start up.</source>
-        <translation>Schalte Dein nymea System ein und warte einen Moment bis es gestartet ist.</translation>
+        <translation>Schalte dein nymea System ein und warte einen Moment, bis es gestartet ist.</translation>
     </message>
     <message>
         <location filename="../ui/connection/ConnectionWizard.qml" line="385"/>
@@ -1461,7 +1461,7 @@
     <message>
         <location filename="../ui/connection/ConnectionWizard.qml" line="530"/>
         <source>Select the WiFi you want to use.</source>
-        <translation>Wähle das WLAN aus welches Du benutzen möchtest.</translation>
+        <translation>Wähle das WLAN aus, welches du benutzen möchtest.</translation>
     </message>
     <message>
         <location filename="../ui/connection/ConnectionWizard.qml" line="578"/>
@@ -1472,7 +1472,7 @@
         <location filename="../ui/connection/ConnectionWizard.qml" line="626"/>
         <location filename="../ui/connection/ConnectionWizard.qml" line="639"/>
         <source>Hidden WiFi</source>
-        <translation>Verstecktest WLAN</translation>
+        <translation>Verstecktes WLAN</translation>
     </message>
     <message>
         <location filename="../ui/connection/ConnectionWizard.qml" line="640"/>
@@ -1502,7 +1502,7 @@
     <message>
         <location filename="../ui/connection/ConnectionWizard.qml" line="744"/>
         <source>Please wait while the nymea system is being connected to the WiFi.</source>
-        <translation>Bitte warte bis Dein nymea System mit dem WLAN verbunden ist.</translation>
+        <translation>Bitte warte, bis dein nymea System mit dem WLAN verbunden ist.</translation>
     </message>
     <message>
         <location filename="../ui/connection/ConnectionWizard.qml" line="763"/>
@@ -1517,7 +1517,7 @@
     <message>
         <location filename="../ui/connection/ConnectionWizard.qml" line="825"/>
         <source>Waiting for your nymea setup to appear in the network.</source>
-        <translation>Warte bis Dein nymea System im Netzwerk auftaucht.</translation>
+        <translation>Warte, bis dein nymea System im Netzwerk auftaucht.</translation>
     </message>
     <message>
         <location filename="../ui/connection/ConnectionWizard.qml" line="500"/>
@@ -1879,7 +1879,7 @@
     <message>
         <location filename="../ui/mainviews/dashboard/DashboardWebViewDelegate.qml" line="101"/>
         <source>Web view is not supported on this platform.</source>
-        <translation>Die Web-Ansicht ist auf dieser Plattform nicht unterstützt.</translation>
+        <translation>Die Web-Ansicht wird auf dieser Plattform nicht unterstützt.</translation>
     </message>
     <message>
         <location filename="../ui/mainviews/dashboard/DashboardWebViewDelegate.qml" line="164"/>
@@ -2336,7 +2336,7 @@
     <message>
         <location filename="../ui/magic/EditRulePage.qml" line="462"/>
         <source>Execute actions when something happens.</source>
-        <translation>Aktionen ausführen wenn ein Ereignis eintritt.</translation>
+        <translation>Aktionen ausführen, wenn ein Ereignis eintritt.</translation>
     </message>
     <message>
         <location filename="../ui/magic/EditRulePage.qml" line="463"/>
@@ -2370,12 +2370,12 @@
     <message>
         <location filename="../ui/magic/EditRulePage.qml" line="528"/>
         <source>Do something while a condition is met.</source>
-        <translation>Etwas tun während eine Bedingung erfüllt ist.</translation>
+        <translation>Etwas tun, während eine Bedingung erfüllt ist.</translation>
     </message>
     <message>
         <location filename="../ui/magic/EditRulePage.qml" line="530"/>
         <source>...but only if those conditions are met...</source>
-        <translation>...aber nur wenn diese Bedingungen erfüllt sind...</translation>
+        <translation>...aber nur, wenn diese Bedingungen erfüllt sind...</translation>
     </message>
     <message>
         <location filename="../ui/magic/EditRulePage.qml" line="531"/>
@@ -2410,7 +2410,7 @@
     <message>
         <location filename="../ui/magic/EditRulePage.qml" line="643"/>
         <source>Just pick some actions which will be executed when the scene is activated. Scenes are like any other magic except they can also be activated manually.</source>
-        <translation>Wähle Aktionen aus welche ausgeführt werden sobald die Szene aktiviert wird. Szenen sind wie alle andere Magie, mit Ausnahme, dass sie auch manuell aktiviert werden können.</translation>
+        <translation>Wähle Aktionen aus, die ausgeführt werden, sobald die Szene aktiviert wird. Szenen sind wie jede andere Magie, mit der Ausnahme, dass sie auch manuell aktiviert werden können.</translation>
     </message>
     <message>
         <location filename="../ui/magic/EditRulePage.qml" line="740"/>
@@ -2799,12 +2799,12 @@
     <message>
         <location filename="../ui/mainviews/airconditioning/EditZoneThingsPage.qml" line="179"/>
         <source>Indoor sensors</source>
-        <translation>Inneraumsensoren</translation>
+        <translation>Innenraumsensoren</translation>
     </message>
     <message>
         <location filename="../ui/mainviews/airconditioning/EditZoneThingsPage.qml" line="198"/>
         <source>Add indoor sensor</source>
-        <translation>Inneraumsensor hinzufügen</translation>
+        <translation>Innenraumsensor hinzufügen</translation>
     </message>
     <message>
         <location filename="../ui/mainviews/airconditioning/EditZoneThingsPage.qml" line="205"/>
@@ -2884,7 +2884,7 @@
     <message>
         <location filename="../ui/mainviews/airconditioning/EditZoneThingsPage.qml" line="130"/>
         <source>Before a valve can be assigned to this zone, it needs to be connected to nymea.</source>
-        <translation>Bevor ein Ventil einer Zone zugewiesen werden kann, muss er an nymea angebunden werden.</translation>
+        <translation>Bevor ein Ventil einer Zone zugewiesen werden kann, muss es an nymea angebunden werden.</translation>
     </message>
     <message>
         <location filename="../ui/mainviews/airconditioning/EditZoneThingsPage.qml" line="131"/>
@@ -2907,7 +2907,7 @@
     <message>
         <location filename="../ui/mainviews/ElectricVehiclesView.qml" line="115"/>
         <source>Connect your cars and chargers in order to access them from here.</source>
-        <translation>Verbinde dein Auto und den Lader um von hier aus zuzugreifen.</translation>
+        <translation>Verbinde dein Auto und den Lader, um von hier aus zuzugreifen.</translation>
     </message>
     <message>
         <location filename="../ui/mainviews/ElectricVehiclesView.qml" line="117"/>
@@ -2945,7 +2945,19 @@
     <message>
         <location filename="../ui/mainviews/energy/EnergySettingsPage.qml" line="94"/>
         <source>Uncheck individual consumers to hide them from the energy charts.</source>
-        <translation>Entferne das Häkchen bei einzelnen Verbrauchern um diese in den Energieansichten auszublenden.</translation>
+        <translation>Entferne das Häkchen bei einzelnen Verbrauchern, um diese in den Energieansichten auszublenden.</translation>
+    </message>
+    <message>
+        <source>View settings</source>
+        <translation>Ansichtseinstellungen</translation>
+    </message>
+    <message>
+        <source>With a root meter, separately shown EV chargers remain visible in the energy view. This setting determines whether their power is also counted in the household total.</source>
+        <translation>Bei konfiguriertem Hauptzähler bleiben separat angezeigte EV-Ladegeräte in der Energieansicht sichtbar. Diese Einstellung legt fest, ob ihre Leistung auch zum gesamten Haushaltsverbrauch gezählt wird.</translation>
+    </message>
+    <message>
+        <source>Include separate loads in household total</source>
+        <translation>Separate Verbraucher zum Haushaltsgesamtverbrauch zählen</translation>
     </message>
 </context>
 <context>
@@ -3094,7 +3106,7 @@
     <message>
         <location filename="../ui/system/EvDashSettingsPage.qml" line="229"/>
         <source>Dashboard enabled</source>
-        <translation type="unfinished"></translation>
+        <translation>Dashboard aktivieren</translation>
     </message>
     <message>
         <location filename="../ui/system/EvDashSettingsPage.qml" line="274"/>
@@ -3195,7 +3207,7 @@
     <message>
         <location filename="../ui/mainviews/FavoritesView.qml" line="267"/>
         <source>It appears there are no things set up either yet. In order to use favorites you need to add some things first.</source>
-        <translation>Es scheint als seien auch noch keine &quot;Things&quot; eingerichtet. Um Favoriten einzurichten musst Du zuerst einige &quot;Things&quot; hinzufügen.</translation>
+        <translation>Es scheint, als seien auch noch keine &quot;Things&quot; eingerichtet. Um Favoriten einzurichten, musst du zuerst einige &quot;Things&quot; hinzufügen.</translation>
     </message>
     <message>
         <location filename="../ui/mainviews/FavoritesView.qml" line="268"/>
@@ -3213,7 +3225,7 @@
     <message>
         <location filename="../ui/devicepages/FingerprintReaderDevicePage.qml" line="47"/>
         <source>Manage access</source>
-        <translation>Zugriff Einrichten</translation>
+        <translation>Zugriff einrichten</translation>
     </message>
     <message>
         <location filename="../ui/devicepages/FingerprintReaderDevicePage.qml" line="77"/>
@@ -3269,7 +3281,7 @@
     <message>
         <location filename="../ui/devicepages/FingerprintReaderDevicePage.qml" line="226"/>
         <source>Left index finger</source>
-        <translation>Linker Zeigerfinger</translation>
+        <translation>Linker Zeigefinger</translation>
     </message>
     <message>
         <location filename="../ui/devicepages/FingerprintReaderDevicePage.qml" line="227"/>
@@ -3351,7 +3363,7 @@ Bitte versuche es erneut.</translation>
     <message>
         <location filename="../ui/devicepages/FingerprintReaderDevicePage.qml" line="321"/>
         <source>Access request details</source>
-        <translation>Details über Zugriffanfrage</translation>
+        <translation>Details über Zugriffsanfrage</translation>
     </message>
     <message>
         <location filename="../ui/devicepages/FingerprintReaderDevicePage.qml" line="324"/>
@@ -3402,7 +3414,7 @@ Bitte versuche es erneut.</translation>
     <message>
         <location filename="../ui/mainviews/GaragesView.qml" line="67"/>
         <source>Connect your garage doors in order to control them from here.</source>
-        <translation>Verbinde deine Garagentore um diese von hier aus zu steuern.</translation>
+        <translation>Verbinde deine Garagentore, um diese von hier aus zu steuern.</translation>
     </message>
     <message>
         <location filename="../ui/mainviews/GaragesView.qml" line="69"/>
@@ -3510,6 +3522,16 @@ Bitte versuche es erneut.</translation>
         <location filename="../ui/system/GeneralSettingsPage.qml" line="377"/>
         <source>I have read the message.</source>
         <translation>Ich habe den Hinweis gelesen.</translation>
+    </message>
+    <message>
+        <source>Factory reset</source>
+        <translation>Werkseinstellungen zurücksetzen</translation>
+    </message>
+    <message>
+        <source>Are you sure you want to delete all settings and configurations?
+Please make sure you have a backup of your configurations. The system will perform a restart into the factory defaults once the reset has been done.</source>
+        <translation>Bist du sicher, dass du alle Einstellungen und Konfigurationen löschen möchtest?
+Bitte stelle sicher, dass du eine Sicherungskopie deiner Konfigurationen hast. Das System wird nach dem Zurücksetzen auf die Werkseinstellungen zurückgesetzt.</translation>
     </message>
 </context>
 <context>
@@ -3640,7 +3662,7 @@ Bitte versuche es erneut.</translation>
     <message>
         <location filename="../ui/components/Graph.qml" line="52"/>
         <source>Sorry, there isn&apos;t enough data to display a graph here yet!</source>
-        <translation>Entschuldigung, es gibt noch nicht genügend Daten um hier ein Diagramm anzuzeigen!</translation>
+        <translation>Entschuldigung, es gibt noch nicht genügend Daten, um hier ein Diagramm anzuzeigen!</translation>
     </message>
 </context>
 <context>
@@ -3653,7 +3675,7 @@ Bitte versuche es erneut.</translation>
     <message>
         <location filename="../ui/mainviews/GroupsView.qml" line="75"/>
         <source>Grouping things can be useful to control multiple devices at once, for example an entire room. Watch out for the group symbol when interacting with things and use it to add them to groups.</source>
-        <translation>&quot;Things&quot; in Gruppen zu verwalten ist hilfreich um mehrere Geräte gleichzeitig zu schalten, z.B. einen ganzen Raum. Halte Ausschau nach dem Gruppensymbol wenn du mit &quot;Things&quot; interagierst und benutze es um sie Gruppen hinzuzufügen.</translation>
+        <translation>&quot;Things&quot; in Gruppen zu verwalten, ist hilfreich, um mehrere Geräte gleichzeitig zu schalten, z.B. einen ganzen Raum. Halte Ausschau nach dem Gruppensymbol, wenn du mit &quot;Things&quot; interagierst, und benutze es, um sie Gruppen hinzuzufügen.</translation>
     </message>
 </context>
 <context>
@@ -3661,7 +3683,7 @@ Bitte versuche es erneut.</translation>
     <message>
         <location filename="../ui/components/Imprint.qml" line="67"/>
         <source>Developer options are now enabled. If you have found this by accident, it is most likely not of any use for you. It will just enable some nerdy developer gibberish in the app. Tap the icon another 10 times to disable it again.</source>
-        <translation>Entwicklereinstellungen sind jetzt aktiviert. Falls Du diese Einstellung aus Zufall gefunden hast, wirst Du wahrscheinlich keinen Nutzen davon haben. Sie aktiviert nur ein wenig unverständliches Entwickler-Zeug. Berühre das Icon weitere 10 mal um die Entwicklereinstellungen wieder zu deaktivieren.</translation>
+        <translation>Entwicklereinstellungen sind jetzt aktiviert. Falls du diese Einstellung aus Zufall gefunden hast, wirst du wahrscheinlich keinen Nutzen davon haben. Sie aktiviert nur ein wenig unverständliches Entwickler-Zeug. Berühre das Icon weitere 10-mal, um die Entwicklereinstellungen wieder zu deaktivieren.</translation>
     </message>
     <message>
         <location filename="../ui/components/Imprint.qml" line="68"/>
@@ -3676,7 +3698,7 @@ Bitte versuche es erneut.</translation>
     <message>
         <location filename="../ui/components/Imprint.qml" line="162"/>
         <source>Visit GitHub page</source>
-        <translation>Besuchen Sie die GitHub Seite</translation>
+        <translation>Besuche die GitHub Seite</translation>
     </message>
     <message>
         <location filename="../ui/components/Imprint.qml" line="171"/>
@@ -3686,7 +3708,7 @@ Bitte versuche es erneut.</translation>
     <message>
         <location filename="../ui/components/Imprint.qml" line="119"/>
         <source>Licensed under the terms of the GNU General Public License, version 3. Please visit the GitHub page for source code and build instructions.</source>
-        <translation>Lizensiert unter den Bedingungen der GNU General Public License, Version 3. Bitte besuche die GitHub Seite für mehr Informationen zum Quellcode und Kompilier-Anleitungen.</translation>
+        <translation>Lizenziert unter den Bedingungen der GNU General Public License, Version 3. Bitte besuche die GitHub Seite für mehr Informationen zum Quellcode und Kompilier-Anleitungen.</translation>
     </message>
     <message>
         <location filename="../ui/components/Imprint.qml" line="181"/>
@@ -3711,7 +3733,7 @@ Bitte versuche es erneut.</translation>
     <message>
         <location filename="../ui/components/Imprint.qml" line="152"/>
         <source>Visit the nymea project website</source>
-        <translation>Besuchen Sie die nymea-Projektwebseite</translation>
+        <translation>Besuche die nymea-Projektwebseite</translation>
     </message>
     <message>
         <location filename="../ui/components/Imprint.qml" line="191"/>
@@ -3947,7 +3969,7 @@ Bitte versuche es erneut.</translation>
     <message>
         <location filename="../../libnymea-app/types/interfaces.cpp" line="253"/>
         <source>A thing is turned on or off</source>
-        <translation>Ein Gerät wurde ein oder ausgeschaltet</translation>
+        <translation>Ein Gerät wurde ein- oder ausgeschaltet</translation>
     </message>
     <message>
         <location filename="../../libnymea-app/types/interfaces.cpp" line="253"/>
@@ -4015,12 +4037,12 @@ Bitte versuche es erneut.</translation>
         <location filename="../../libnymea-app/types/interfaces.cpp" line="331"/>
         <location filename="../../libnymea-app/types/interfaces.cpp" line="333"/>
         <source>Shutters</source>
-        <translation>Rolläden</translation>
+        <translation>Rollläden</translation>
     </message>
     <message>
         <location filename="../../libnymea-app/types/interfaces.cpp" line="387"/>
         <source>Humidity sensors</source>
-        <translation>Feuchtigkeitsensoren</translation>
+        <translation>Feuchtigkeitssensoren</translation>
     </message>
     <message>
         <location filename="../../libnymea-app/types/interfaces.cpp" line="388"/>
@@ -4089,7 +4111,7 @@ Bitte versuche es erneut.</translation>
     <message>
         <location filename="../../libnymea-app/types/interfaces.cpp" line="459"/>
         <source>Decrease volume</source>
-        <translation>Laustärke verringern</translation>
+        <translation>Lautstärke verringern</translation>
     </message>
     <message>
         <location filename="../../libnymea-app/types/interfaces.cpp" line="198"/>
@@ -4184,7 +4206,7 @@ Bitte versuche es erneut.</translation>
     <message>
         <location filename="../../libnymea-app/types/interfaces.cpp" line="191"/>
         <source>Access control systems</source>
-        <translation>Zutrittsysteme</translation>
+        <translation>Zutrittssysteme</translation>
     </message>
     <message>
         <location filename="../../libnymea-app/types/interfaces.cpp" line="192"/>
@@ -4480,7 +4502,7 @@ Bitte versuche es erneut.</translation>
     <message>
         <location filename="../../libnymea-app/types/interfaces.cpp" line="457"/>
         <source>Volume</source>
-        <translation>Laustärke</translation>
+        <translation>Lautstärke</translation>
     </message>
     <message>
         <location filename="../../libnymea-app/types/interfaces.cpp" line="457"/>
@@ -4579,7 +4601,7 @@ Bitte versuche es erneut.</translation>
     <message>
         <location filename="../../libnymea-app/types/interfaces.cpp" line="390"/>
         <source>Incoming events</source>
-        <translation>Einkommende Ereignisse</translation>
+        <translation>Eingehende Ereignisse</translation>
     </message>
     <message>
         <location filename="../../libnymea-app/types/interfaces.cpp" line="391"/>
@@ -4684,7 +4706,7 @@ Bitte versuche es erneut.</translation>
     <message>
         <location filename="../../libnymea-app/types/interfaces.cpp" line="425"/>
         <source>Outgoing events</source>
-        <translation>Ausgehende ereignisse</translation>
+        <translation>Ausgehende Ereignisse</translation>
     </message>
     <message>
         <location filename="../../libnymea-app/types/interfaces.cpp" line="426"/>
@@ -4998,7 +5020,7 @@ Bitte versuche es erneut.</translation>
     <message>
         <location filename="../../libnymea-app/types/interfaces.cpp" line="250"/>
         <source>Flammable gas level changed</source>
-        <translation>Wert für Entflammbare Gase geändert</translation>
+        <translation>Wert für entflammbare Gase geändert</translation>
     </message>
     <message>
         <location filename="../../libnymea-app/types/interfaces.cpp" line="338"/>
@@ -5041,22 +5063,22 @@ Bitte versuche es erneut.</translation>
     <message>
         <location filename="../../libnymea-app/types/interfaces.cpp" line="453"/>
         <source>Air flow rate</source>
-        <translation>Luftflußrate</translation>
+        <translation>Luftflussrate</translation>
     </message>
     <message>
         <location filename="../../libnymea-app/types/interfaces.cpp" line="453"/>
         <source>Air flow rate changed</source>
-        <translation>Luftflußrate geändert</translation>
+        <translation>Luftflussrate geändert</translation>
     </message>
     <message>
         <location filename="../../libnymea-app/types/interfaces.cpp" line="453"/>
         <source>Set air flow rate</source>
-        <translation>Setze Luftflußrate</translation>
+        <translation>Setze Luftflussrate</translation>
     </message>
     <message>
         <location filename="../../libnymea-app/types/interfaces.cpp" line="479"/>
         <source>Fire sensors</source>
-        <translation>Feuer Sensoren</translation>
+        <translation>Feuersensoren</translation>
     </message>
     <message>
         <location filename="../../libnymea-app/types/interfaces.cpp" line="480"/>
@@ -5389,7 +5411,7 @@ Bitte versuche es erneut.</translation>
     <message>
         <location filename="../ui/connection/LoginPage.qml" line="41"/>
         <source>Sorry, that wasn&apos;t right. Try again please.</source>
-        <translation>Entschuldingung, das war nicht richtig. Bitte versuche es erneut.</translation>
+        <translation>Entschuldigung, das war nicht richtig. Bitte versuche es erneut.</translation>
     </message>
     <message>
         <location filename="../ui/connection/LoginPage.qml" line="54"/>
@@ -5508,7 +5530,7 @@ Bitte versuche es erneut.</translation>
     <message>
         <location filename="../ui/appsettings/LookAndFeelSettingsPage.qml" line="219"/>
         <source>The application needs to be restarted for style changes to take effect.</source>
-        <translation>Die Anwendung muss neu gestartet werden damit Stil-Änderungen wirksam werden.</translation>
+        <translation>Die Anwendung muss neu gestartet werden, damit Stil-Änderungen wirksam werden.</translation>
     </message>
     <message>
         <location filename="../ui/appsettings/LookAndFeelSettingsPage.qml" line="151"/>
@@ -5518,7 +5540,7 @@ Bitte versuche es erneut.</translation>
     <message>
         <location filename="../ui/appsettings/LookAndFeelSettingsPage.qml" line="165"/>
         <source>Screen off timeout</source>
-        <translation>Leerlaufzeit bis der Bildschirm ausgeschaltet wird</translation>
+        <translation>Leerlaufzeit, bis der Bildschirm ausgeschaltet wird</translation>
     </message>
     <message>
         <location filename="../ui/appsettings/LookAndFeelSettingsPage.qml" line="174"/>
@@ -5581,7 +5603,7 @@ Bitte versuche es erneut.</translation>
     <message>
         <location filename="../ui/MagicPage.qml" line="180"/>
         <source>Use magic to make your things smart! In a few easy steps you&apos;ll have your things wired up and work for you.</source>
-        <translation>Benutze Magie um deine &quot;Things&quot; smart zu machen! In ein paar wenigen Schritten werden deine Geräte und Dienste vernetzt sein und dir das Leben erleichtern.</translation>
+        <translation>Benutze Magie, um deine &quot;Things&quot; smart zu machen! In ein paar wenigen Schritten werden deine Geräte und Dienste vernetzt sein und dir das Leben erleichtern.</translation>
     </message>
     <message>
         <location filename="../ui/MagicPage.qml" line="182"/>
@@ -5850,7 +5872,7 @@ Bitte versuche es erneut.</translation>
     <message>
         <location filename="../ui/mainviews/MediaView.qml" line="74"/>
         <source>Connect your media players in order to control them from here.</source>
-        <translation>Verbinde deine Medienabspielgeräte um diese von hier aus zu steuern.</translation>
+        <translation>Verbinde deine Medienabspielgeräte, um diese von hier aus zu steuern.</translation>
     </message>
     <message>
         <location filename="../ui/mainviews/MediaView.qml" line="76"/>
@@ -6081,7 +6103,7 @@ Bitte versuche es erneut.</translation>
     <message>
         <location filename="../ui/system/ModbusRtuSettingsPage.qml" line="67"/>
         <source>Modbus is not supported on this platform.</source>
-        <translation>Modbus ist auf diesem System nicht unterstützt.</translation>
+        <translation>Modbus wird auf diesem System nicht unterstützt.</translation>
     </message>
     <message>
         <location filename="../ui/system/ModbusRtuSettingsPage.qml" line="111"/>
@@ -6106,7 +6128,7 @@ Bitte versuche es erneut.</translation>
     <message>
         <location filename="../ui/system/ModbusRtuSettingsPage.qml" line="120"/>
         <source>Space parity</source>
-        <translation>Raumparität</translation>
+        <translation>Space-Parität</translation>
     </message>
     <message>
         <location filename="../ui/system/ModbusRtuSettingsPage.qml" line="121"/>
@@ -6151,7 +6173,7 @@ Bitte versuche es erneut.</translation>
     <message>
         <location filename="../ui/system/ModbusRtuSettingsPage.qml" line="155"/>
         <source>One and a half stop bits</source>
-        <translation>Eineinhalt Stopbits</translation>
+        <translation>Eineinhalb Stopbits</translation>
     </message>
     <message>
         <location filename="../ui/system/ModbusRtuSettingsPage.qml" line="156"/>
@@ -6171,7 +6193,7 @@ Bitte versuche es erneut.</translation>
     <message>
         <location filename="../ui/system/ModbusRtuSettingsPage.qml" line="197"/>
         <source>Modbus RTU is not supported on this platorm.</source>
-        <translation>Modbus RTU ist auf diesem System nicht unterstützt.</translation>
+        <translation>Modbus RTU wird auf diesem System nicht unterstützt.</translation>
     </message>
     <message>
         <location filename="../ui/system/ModbusRtuSettingsPage.qml" line="209"/>
@@ -6402,7 +6424,7 @@ Die Versuchsdauer muss mindestens 10 ms betragen.</translation>
     <message>
         <location filename="../ui/system/MqttPolicyPage.qml" line="58"/>
         <source>Client info</source>
-        <translation>Klient-Informationen</translation>
+        <translation>Client-Informationen</translation>
     </message>
 </context>
 <context>
@@ -6540,7 +6562,7 @@ Die Versuchsdauer muss mindestens 10 ms betragen.</translation>
     <message>
         <location filename="../ui/system/NetworkSettingsPage.qml" line="202"/>
         <source>Site connected</source>
-        <translation>Im Intra-Net verbunden</translation>
+        <translation>Im Intranet verbunden</translation>
     </message>
     <message>
         <location filename="../ui/system/NetworkSettingsPage.qml" line="204"/>
@@ -6560,7 +6582,7 @@ Die Versuchsdauer muss mindestens 10 ms betragen.</translation>
     <message>
         <location filename="../ui/system/NetworkSettingsPage.qml" line="244"/>
         <source>Disable networking?</source>
-        <translation>Netwerk deativieren?</translation>
+        <translation>Netzwerk deaktivieren?</translation>
     </message>
     <message>
         <location filename="../ui/system/NetworkSettingsPage.qml" line="260"/>
@@ -6705,7 +6727,7 @@ Die Versuchsdauer muss mindestens 10 ms betragen.</translation>
     <message>
         <location filename="../ui/system/NetworkSettingsPage.qml" line="172"/>
         <source>Network management is unavailable on this system.</source>
-        <translation>Die Netwerkverwaltung ist auf dieses System nicht verfügbar.</translation>
+        <translation>Die Netzwerkverwaltung ist auf diesem System nicht verfügbar.</translation>
     </message>
     <message>
         <location filename="../ui/system/NetworkSettingsPage.qml" line="420"/>
@@ -6818,7 +6840,7 @@ Die Versuchsdauer muss mindestens 10 ms betragen.</translation>
     <message>
         <location filename="../ui/system/NetworkSettingsPage.qml" line="88"/>
         <source>This feature is not supported on this platform.</source>
-        <translation>Diese Funktion wird auf diese Plattform nicht unterstützt.</translation>
+        <translation>Diese Funktion wird auf dieser Plattform nicht unterstützt.</translation>
     </message>
     <message>
         <location filename="../ui/system/NetworkSettingsPage.qml" line="245"/>
@@ -6855,6 +6877,174 @@ Die Versuchsdauer muss mindestens 10 ms betragen.</translation>
         <location filename="../ui/system/NetworkSettingsPage.qml" line="816"/>
         <source>Disconnecting this network interface may make this %1 system inaccessible from this app. If this interface is currently carrying your connection, you may lose access until another network path is available.</source>
         <translation>Das Trennen dieser Netzwerkschnittstelle kann dazu führen, dass dieses %1 System über diese App nicht mehr erreichbar ist. Wenn Deine Verbindung gerade über diese Schnittstelle läuft, verlierst Du möglicherweise den Zugriff, bis ein anderer Netzwerkpfad verfügbar ist.</translation>
+    </message>
+    <message>
+        <source>NetworkManager</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>systemd-networkd</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 (not running)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Ethernet</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>WiFi</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Loopback</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Bridge</source>
+        <translation type="unfinished">Bridge</translation>
+    </message>
+    <message>
+        <source>VLAN</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>TUN</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>TAP</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unknown type</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Down</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation type="unfinished">Aus</translation>
+    </message>
+    <message>
+        <source>No carrier</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Dormant</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Carrier</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Degraded</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Routable</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Managed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Configured</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Network management</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Network interfaces</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No network interfaces reported by the system.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>All network interfaces are hidden by the filter.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No IPv4 address</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This network interface is no longer available.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Configuration</source>
+        <translation type="unfinished">Einstellungen</translation>
+    </message>
+    <message>
+        <source>Wired connection</source>
+        <translation type="unfinished">Kabelgebundene Verbindung</translation>
+    </message>
+    <message>
+        <source>WiFi connection</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Interface</source>
+        <translation type="unfinished">Schnittstelle</translation>
+    </message>
+    <message>
+        <source>Type</source>
+        <translation type="unfinished">Typ</translation>
+    </message>
+    <message>
+        <source>MAC address</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Administrative state</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Operational state</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Management</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>IPv4 addresses</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No IPv4 addresses</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>IPv6 addresses</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No IPv6 addresses</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Netmask %1</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -7243,7 +7433,7 @@ Die Versuchsdauer muss mindestens 10 ms betragen.</translation>
     <message>
         <location filename="../ui/Nymea.qml" line="230"/>
         <source>Incoming Events</source>
-        <translation>Einkommende Ereignisse</translation>
+        <translation>Eingehende Ereignisse</translation>
     </message>
     <message>
         <location filename="../ui/Nymea.qml" line="232"/>
@@ -7253,7 +7443,7 @@ Die Versuchsdauer muss mindestens 10 ms betragen.</translation>
     <message>
         <location filename="../ui/Nymea.qml" line="235"/>
         <source>Shutters</source>
-        <translation>Rolläden</translation>
+        <translation>Rollläden</translation>
     </message>
     <message>
         <location filename="../ui/Nymea.qml" line="238"/>
@@ -7610,7 +7800,7 @@ Die Versuchsdauer muss mindestens 10 ms betragen.</translation>
         <location filename="../ui/utils/NymeaUtils.qml" line="206"/>
         <location filename="../ui/utils/NymeaUtils.qml" line="235"/>
         <source>Execute actions and use things and services.</source>
-        <translation type="unfinished"></translation>
+        <translation>Führe Aktionen aus und nutze Geräte und Services.</translation>
     </message>
     <message>
         <location filename="../ui/utils/NymeaUtils.qml" line="211"/>
@@ -7723,7 +7913,7 @@ Möchtest Du fortfahren?</translation>
     <message>
         <location filename="../ui/system/PackageListPage.qml" line="100"/>
         <source>We&apos;re sorry. We couldn&apos;t find any package matching the search term %1.</source>
-        <translation>Es tut uns leid. Wir konnten keine Pakete finden, auf denen der Suchbegriff %1 zutrifft.</translation>
+        <translation>Es tut uns leid. Wir konnten keine Pakete finden, auf die der Suchbegriff %1 zutrifft.</translation>
     </message>
 </context>
 <context>
@@ -8120,7 +8310,7 @@ Möchtest Du fortfahren?</translation>
     <message>
         <location filename="../ui/mainviews/energy/PowerProductionBalanceHistory.qml" line="131"/>
         <source>My production history</source>
-        <translation>Meine Erzeugnishistorie</translation>
+        <translation>Meine Erzeugungshistorie</translation>
     </message>
     <message>
         <location filename="../ui/mainviews/energy/PowerProductionBalanceHistory.qml" line="328"/>
@@ -8217,6 +8407,10 @@ Möchtest Du fortfahren?</translation>
         <location filename="../ui/PushButtonAuthPage.qml" line="82"/>
         <source>If the status LED flashes red briefly or this screen remains displayed, the authentication has failed. Please go back and restart the process.</source>
         <translation>Falls die Status-LED kurz rot leuchtet oder dieser Bildschirm dauerhaft angezeigt wird, ist die Authentifizierung abgebrochen. Gehe zurück und starte den Prozess erneut.</translation>
+    </message>
+    <message>
+        <source>Please press the button on your %1 gateway to authenticate this device.</source>
+        <translation>Bitte drücke den Knopf auf deinem %1 Gateway, um die Authentifizierung abzuschließen.</translation>
     </message>
 </context>
 <context>
@@ -8452,7 +8646,7 @@ Möchtest Du fortfahren?</translation>
         <location filename="../ui/system/RfidSettingsPage.qml" line="242"/>
         <location filename="../ui/system/RfidSettingsPage.qml" line="1671"/>
         <source>Are you sure you want to remove &quot;%1&quot; for %2?</source>
-        <translation>Sind Sie sicher, dass Sie &quot;%1&quot; für %2 entfernen möchten?</translation>
+        <translation>Bist du sicher, dass du &quot;%1&quot; für %2 entfernen möchtest?</translation>
     </message>
     <message>
         <location filename="../ui/system/RfidSettingsPage.qml" line="284"/>
@@ -8490,12 +8684,12 @@ Möchtest Du fortfahren?</translation>
     <message>
         <location filename="../ui/system/RfidSettingsPage.qml" line="432"/>
         <source>Select the user this RFID tag belongs to.</source>
-        <translation>Wählen Sie den Benutzer aus, dem dieser RFID-Tag gehört.</translation>
+        <translation>Wähle den Benutzer aus, dem dieser RFID-Tag gehört.</translation>
     </message>
     <message>
         <location filename="../ui/system/RfidSettingsPage.qml" line="505"/>
         <source>Choose how to read the RFID tag for %1.</source>
-        <translation>Wählen Sie aus, wie der RFID-Tag für %1 gelesen werden soll.</translation>
+        <translation>Wähle aus, wie der RFID-Tag für %1 gelesen werden soll.</translation>
     </message>
     <message>
         <location filename="../ui/system/RfidSettingsPage.qml" line="517"/>
@@ -8505,7 +8699,7 @@ Möchtest Du fortfahren?</translation>
     <message>
         <location filename="../ui/system/RfidSettingsPage.qml" line="518"/>
         <source>Select a charger and prepare it for the next RFID tag.</source>
-        <translation>Wählen Sie eine Ladestation aus und bereiten Sie sie auf den nächsten RFID-Tag vor.</translation>
+        <translation>Wähle eine Ladestation aus und bereite sie auf den nächsten RFID-Tag vor.</translation>
     </message>
     <message>
         <location filename="../ui/system/RfidSettingsPage.qml" line="529"/>
@@ -8515,7 +8709,7 @@ Möchtest Du fortfahren?</translation>
     <message>
         <location filename="../ui/system/RfidSettingsPage.qml" line="530"/>
         <source>Type the RFID code manually.</source>
-        <translation>Geben Sie den RFID-Code manuell ein.</translation>
+        <translation>Gib den RFID-Code manuell ein.</translation>
     </message>
     <message>
         <location filename="../ui/system/RfidSettingsPage.qml" line="543"/>
@@ -8552,7 +8746,7 @@ Möchtest Du fortfahren?</translation>
     <message>
         <location filename="../ui/system/RfidSettingsPage.qml" line="561"/>
         <source>Select the charger that should scan the RFID tag.</source>
-        <translation>Wählen Sie die Ladestation aus, die den RFID-Tag scannen soll.</translation>
+        <translation>Wähle die Ladestation aus, die den RFID-Tag scannen soll.</translation>
     </message>
     <message>
         <location filename="../ui/system/RfidSettingsPage.qml" line="578"/>
@@ -8592,7 +8786,7 @@ Möchtest Du fortfahren?</translation>
     <message>
         <location filename="../ui/system/RfidSettingsPage.qml" line="666"/>
         <source>Present the RFID tag to %1 now.</source>
-        <translation>Halten Sie den RFID-Tag jetzt an %1.</translation>
+        <translation>Halte den RFID-Tag jetzt an %1.</translation>
     </message>
     <message>
         <location filename="../ui/system/RfidSettingsPage.qml" line="667"/>
@@ -8617,7 +8811,7 @@ Möchtest Du fortfahren?</translation>
     <message>
         <location filename="../ui/system/RfidSettingsPage.qml" line="772"/>
         <source>Please go back and select another charger.</source>
-        <translation>Bitte gehen Sie zurück und wählen Sie eine andere Ladestation aus.</translation>
+        <translation>Bitte gehe zurück und wähle eine andere Ladestation aus.</translation>
     </message>
     <message>
         <location filename="../ui/system/RfidSettingsPage.qml" line="802"/>
@@ -8632,7 +8826,7 @@ Möchtest Du fortfahren?</translation>
     <message>
         <location filename="../ui/system/RfidSettingsPage.qml" line="823"/>
         <source>Enter the RFID code manually.</source>
-        <translation>Geben Sie den RFID-Code manuell ein.</translation>
+        <translation>Gib den RFID-Code manuell ein.</translation>
     </message>
     <message>
         <location filename="../ui/system/RfidSettingsPage.qml" line="843"/>
@@ -8648,7 +8842,7 @@ Möchtest Du fortfahren?</translation>
     <message>
         <location filename="../ui/system/RfidSettingsPage.qml" line="952"/>
         <source>Name the RFID tag, configure its charging profile, then prepare the charger for the next tag.</source>
-        <translation>Benennen Sie den RFID-Tag, konfigurieren Sie sein Ladeprofil und bereiten Sie anschließend die Ladestation auf den nächsten Tag vor.</translation>
+        <translation>Benenne den RFID-Tag, konfiguriere sein Ladeprofil und bereite anschließend die Ladestation auf den nächsten Tag vor.</translation>
     </message>
     <message>
         <location filename="../ui/system/RfidSettingsPage.qml" line="954"/>
@@ -8658,7 +8852,7 @@ Möchtest Du fortfahren?</translation>
     <message>
         <location filename="../ui/system/RfidSettingsPage.qml" line="955"/>
         <source>Name the RFID tag and configure its charging profile.</source>
-        <translation>Benennen Sie den RFID-Tag und konfigurieren Sie sein Ladeprofil.</translation>
+        <translation>Benenne den RFID-Tag und konfiguriere sein Ladeprofil.</translation>
     </message>
     <message>
         <location filename="../ui/system/RfidSettingsPage.qml" line="956"/>
@@ -8809,7 +9003,7 @@ Möchtest Du fortfahren?</translation>
     <message>
         <location filename="../ui/system/RfidSettingsPage.qml" line="1693"/>
         <source>Do you want to save the changes before leaving this page?</source>
-        <translation>Möchten Sie die Änderungen speichern, bevor Sie diese Seite verlassen?</translation>
+        <translation>Möchtest du die Änderungen speichern, bevor du diese Seite verlässt?</translation>
     </message>
     <message>
         <location filename="../ui/system/RfidSettingsPage.qml" line="1701"/>
@@ -8873,7 +9067,7 @@ Möchtest Du fortfahren?</translation>
     <message>
         <location filename="../ui/RootItem.qml" line="718"/>
         <source>The version of the %1 system you are trying to connect to is too new. This app supports only up to API version %2 but this %1 system provides API version %3. Please update %4.</source>
-        <translation>Die Version dieses %1 Systems ist zu neu. Diese App unterstützt nur bis zu API Version %2, dieses %1 System basiert jedoch auf API Version %3. Bitte update %4.</translation>
+        <translation>Die Version dieses %1 Systems ist zu neu. Diese App unterstützt nur bis zu API Version %2, dieses %1 System basiert jedoch auf API Version %3. Bitte aktualisiere %4.</translation>
     </message>
 </context>
 <context>
@@ -8919,7 +9113,7 @@ Möchtest Du fortfahren?</translation>
     <message>
         <location filename="../ui/mainviews/ScenesView.qml" line="85"/>
         <source>It appears there are no things set up either yet. In order to use scenes you need to add some things first.</source>
-        <translation>Es scheint als seien auch noch keine &quot;Things&quot; eingerichtet. Um Szenen zu erstellen musst Du zuerst einige &quot;Things&quot; hinzufügen.</translation>
+        <translation>Es scheint, als seien auch noch keine &quot;Things&quot; eingerichtet. Um Szenen zu erstellen, musst du zuerst einige &quot;Things&quot; hinzufügen.</translation>
     </message>
     <message>
         <location filename="../ui/mainviews/ScenesView.qml" line="86"/>
@@ -8947,7 +9141,7 @@ Möchtest Du fortfahren?</translation>
     <message>
         <location filename="../ui/magic/ScriptEditor.qml" line="53"/>
         <source>nymea:app is available for all kinds of devices. In order to edit scripts we recommend to use nymea:app on your personal computer or connect a keyboard to your tablet.</source>
-        <translation>nymea:app gibt es für alle Arten von Geräten. Um Scripte zu bearbeiten empfehlen wir nymea:app auf einem PC zu nutzen.</translation>
+        <translation>nymea:app gibt es für alle Arten von Geräten. Um Scripte zu bearbeiten, empfehlen wir, nymea:app auf einem PC zu nutzen.</translation>
     </message>
     <message>
         <location filename="../ui/magic/ScriptEditor.qml" line="75"/>
@@ -8977,7 +9171,7 @@ Möchtest Du fortfahren?</translation>
     <message>
         <location filename="../ui/magic/ScriptEditor.qml" line="226"/>
         <source>The script has not been deployed because it contains errors.</source>
-        <translation>Das Script wurde nicht installiert weil es Fehler enthält.</translation>
+        <translation>Das Script wurde nicht installiert, weil es Fehler enthält.</translation>
     </message>
     <message>
         <location filename="../ui/magic/ScriptEditor.qml" line="407"/>
@@ -8992,7 +9186,7 @@ Möchtest Du fortfahren?</translation>
     <message>
         <location filename="../ui/magic/ScriptEditor.qml" line="211"/>
         <source>An autosaved version of this script has been loaded. Deploy to store this version or reload to restore the deployed version.</source>
-        <translation>Eine automatisch gespeicherte Version dieses Scriptes wurde geladen. Bereitstellen um diese Version zu speichern, Erneut laden um die bereitgestellte Version wiederherzustellen.</translation>
+        <translation>Eine automatisch gespeicherte Version dieses Scriptes wurde geladen. Bereitstellen, um diese Version zu speichern, Erneut laden, um die bereitgestellte Version wiederherzustellen.</translation>
     </message>
     <message>
         <location filename="../ui/magic/ScriptEditor.qml" line="212"/>
@@ -9030,7 +9224,7 @@ Möchtest Du fortfahren?</translation>
     <message>
         <location filename="../ui/magic/ScriptsPage.qml" line="81"/>
         <source>Press &quot;Add script&quot; to get started.</source>
-        <translation>Drücke den &quot;Script erstellen&quot; Knopf um loszulegen.</translation>
+        <translation>Drücke den &quot;Script erstellen&quot; Knopf, um loszulegen.</translation>
     </message>
     <message>
         <location filename="../ui/magic/ScriptsPage.qml" line="83"/>
@@ -9051,7 +9245,7 @@ Möchtest Du fortfahren?</translation>
     <message>
         <location filename="../ui/magic/SelectEventDescriptorPage.qml" line="114"/>
         <source>State change</source>
-        <translation>Zuständsänderung</translation>
+        <translation>Zustandsänderung</translation>
     </message>
     <message>
         <location filename="../ui/magic/SelectEventDescriptorPage.qml" line="114"/>
@@ -9547,7 +9741,7 @@ Möchtest Du fortfahren?</translation>
     <message>
         <location filename="../ui/SettingsPage.qml" line="67"/>
         <source>Configure who can log in</source>
-        <translation>Konfiguriere, wer sich Verbinden darf</translation>
+        <translation>Konfiguriere, wer sich verbinden darf</translation>
     </message>
     <message>
         <location filename="../ui/SettingsPage.qml" line="114"/>
@@ -9562,7 +9756,7 @@ Möchtest Du fortfahren?</translation>
     <message>
         <location filename="../ui/SettingsPage.qml" line="181"/>
         <source>Update your %1 system</source>
-        <translation>Update Dein %1 System</translation>
+        <translation>Aktualisiere dein %1 System</translation>
     </message>
     <message>
         <location filename="../ui/SettingsPage.qml" line="214"/>
@@ -9660,7 +9854,7 @@ Möchtest Du fortfahren?</translation>
     <message>
         <location filename="../ui/thingconfiguration/SetupWizard.qml" line="336"/>
         <source>Make sure your things are set up and connected, try searching again or go back and pick a different kind of thing.</source>
-        <translation>Stellen Sie sicher, dass Ihr &quot;Thing&quot; eingerichtet und verbunden ist, versuchen Sie dann erneut zu suchen oder wählen Sie einen anderen Typ von &quot;Things&quot;.</translation>
+        <translation>Stelle sicher, dass dein &quot;Thing&quot; eingerichtet und verbunden ist, versuche dann erneut zu suchen oder wähle einen anderen Typ von &quot;Things&quot;.</translation>
     </message>
     <message>
         <location filename="../ui/thingconfiguration/SetupWizard.qml" line="361"/>
@@ -9720,7 +9914,7 @@ Möchtest Du fortfahren?</translation>
     <message>
         <location filename="../ui/thingconfiguration/SetupWizard.qml" line="549"/>
         <source>OAuth is not supported on this platform. Please use this app on a different device to set up this thing.</source>
-        <translation>OAuth wird auf diesem System nicht unterstützt. Bitte benutze diese App auf einem anderen Gerät um dieses &quot;Thing&quot; einzurichten.</translation>
+        <translation>OAuth wird auf diesem System nicht unterstützt. Bitte benutze diese App auf einem anderen Gerät, um dieses &quot;Thing&quot; einzurichten.</translation>
     </message>
     <message>
         <location filename="../ui/thingconfiguration/SetupWizard.qml" line="556"/>
@@ -9790,7 +9984,7 @@ Möchtest Du fortfahren?</translation>
     <message>
         <location filename="../ui/devicelistpages/ShutterDeviceListPage.qml" line="28"/>
         <source>Shutters</source>
-        <translation>Rolläden</translation>
+        <translation>Rollläden</translation>
     </message>
 </context>
 <context>
@@ -9798,7 +9992,7 @@ Möchtest Du fortfahren?</translation>
     <message>
         <location filename="../ui/magic/SimpleStateEvaluatorDelegate.qml" line="92"/>
         <source>Press to edit condition</source>
-        <translation>Drücken um Bedingung zu ändern</translation>
+        <translation>Drücken, um Bedingung zu ändern</translation>
     </message>
     <message>
         <location filename="../ui/magic/SimpleStateEvaluatorDelegate.qml" line="100"/>
@@ -10137,7 +10331,7 @@ This can potentially break your system and lead to problems.
 Please only use this if you are sure you want this and consider reporting the issues you find when testing unreleased channels.</source>
         <translation>Das Aktivieren zusätzlicher Software-Quellen erlaubt das Installieren von %1 Vorschauversionen.
 Dies kann unter Umständen deine Installation beschädigen und zu Problemen führen.
-Bitte benutze diese Funktion nur wenn Du sicher bist, dass es das ist was Du möchtest und hilf uns Fehler zu finden indem Du uns darüber informierst.</translation>
+Bitte benutze diese Funktion nur, wenn du sicher bist, dass es das ist, was du möchtest, und hilf uns, Fehler zu finden, indem du uns darüber informierst.</translation>
     </message>
     <message>
         <location filename="../ui/system/SystemUpdatePage.qml" line="402"/>
@@ -10385,7 +10579,7 @@ Bitte benutze diese Funktion nur wenn Du sicher bist, dass es das ist was Du mö
     <message>
         <location filename="../ui/magic/ThingRulesPage.qml" line="182"/>
         <source>Add some using the wizard stick!</source>
-        <translation>Fügen Sie welche mit dem Zauberstab hinzu!</translation>
+        <translation>Füge welche mit dem Zauberstab hinzu!</translation>
     </message>
 </context>
 <context>
@@ -10533,7 +10727,7 @@ Bitte benutze diese Funktion nur wenn Du sicher bist, dass es das ist was Du mö
     <message>
         <location filename="../ui/mainviews/ThingsView.qml" line="76"/>
         <source>In order for your %1 system to be useful, go ahead and add some things.</source>
-        <translation>Um dein %1 system zu nutzen, füge einige &quot;Things&quot; hinzu.</translation>
+        <translation>Um dein %1 System zu nutzen, füge einige &quot;Things&quot; hinzu.</translation>
     </message>
     <message>
         <location filename="../ui/mainviews/ThingsView.qml" line="78"/>
@@ -10629,7 +10823,7 @@ Bitte benutze diese Funktion nur wenn Du sicher bist, dass es das ist was Du mö
     <message>
         <location filename="../ui/mainviews/airconditioning/TimeOverrideDialog.qml" line="41"/>
         <source>Select how long the manual temperature setpoint should be kept.</source>
-        <translation>Wähle aus wie lange der manuelle Modus beibehalten werden soll.</translation>
+        <translation>Wähle aus, wie lange der manuelle Modus beibehalten werden soll.</translation>
     </message>
     <message>
         <location filename="../ui/mainviews/airconditioning/TimeOverrideDialog.qml" line="49"/>
@@ -10639,7 +10833,7 @@ Bitte benutze diese Funktion nur wenn Du sicher bist, dass es das ist was Du mö
     <message>
         <location filename="../ui/mainviews/airconditioning/TimeOverrideDialog.qml" line="62"/>
         <source>Until the temperature is changed by some other event.</source>
-        <translation>Bis die Temperature durch ein anderes Ereignis verändert wird.</translation>
+        <translation>Bis die Temperatur durch ein anderes Ereignis verändert wird.</translation>
     </message>
     <message>
         <location filename="../ui/mainviews/airconditioning/TimeOverrideDialog.qml" line="71"/>
@@ -10914,7 +11108,7 @@ Bitte benutze diese Funktion nur wenn Du sicher bist, dass es das ist was Du mö
     <message>
         <location filename="../ui/system/TunnelProxyServerConfigurationDialog.qml" line="80"/>
         <source>Not requiring a login for the remote connection will allow anyone on the internet to connect to your %1 system.</source>
-        <translation>Wenn keine Anmeldung erfordert wird, wird dieses %1 System für jedermann aus dem Internet zugänglich sein.</translation>
+        <translation>Wenn keine Anmeldung erforderlich ist, wird dieses %1 System für jedermann aus dem Internet zugänglich sein.</translation>
     </message>
     <message>
         <location filename="../ui/system/TunnelProxyServerConfigurationDialog.qml" line="88"/>
@@ -10942,7 +11136,7 @@ Bitte benutze diese Funktion nur wenn Du sicher bist, dass es das ist was Du mö
     <message>
         <location filename="../ui/components/UpdateRunningOverlay.qml" line="86"/>
         <source>The system may restart in order to complete the update. %1:app will reconnect automatically after the update.</source>
-        <translation>Das System wird möglicherweise neu starten um die Aktualisierung abzuschließen. %1:app wird automatisch neu verbinden sobald die Aktualisierung abgeschlossen ist.</translation>
+        <translation>Das System wird möglicherweise neu starten, um die Aktualisierung abzuschließen. %1:app wird automatisch neu verbinden, sobald die Aktualisierung abgeschlossen ist.</translation>
     </message>
 </context>
 <context>
@@ -11069,7 +11263,7 @@ Bitte benutze diese Funktion nur wenn Du sicher bist, dass es das ist was Du mö
     <message>
         <location filename="../ui/system/UsersSettingsPage.qml" line="335"/>
         <source>Devices / Apps accessing %1</source>
-        <translation>Geräte/Anwendungen die auf %1 zugreifen</translation>
+        <translation>Geräte/Anwendungen, die auf %1 zugreifen</translation>
     </message>
     <message>
         <location filename="../ui/system/UsersSettingsPage.qml" line="366"/>
@@ -11195,6 +11389,10 @@ Bitte benutze diese Funktion nur wenn Du sicher bist, dass es das ist was Du mö
         <location filename="../ui/system/UsersSettingsPage.qml" line="633"/>
         <source>Optional</source>
         <translation type="unfinished">Optional</translation>
+    </message>
+    <message>
+        <source>The user has not been added yet. Do you want to discard the changes or return to editing?</source>
+        <translation>Der Benutzer wurde noch nicht hinzugefügt. Möchtest du die Änderungen verwerfen oder zur Bearbeitung zurückkehren?</translation>
     </message>
 </context>
 <context>
@@ -11361,7 +11559,7 @@ Bitte benutze diese Funktion nur wenn Du sicher bist, dass es das ist was Du mö
     <message>
         <location filename="../ui/magic/WriteNfcTagPage.qml" line="65"/>
         <source>Tap an NFC tag to link it to %1.</source>
-        <translation>Berühre ein NFC Tag um es mit %1 zu verknüpfen.</translation>
+        <translation>Berühre ein NFC Tag, um es mit %1 zu verknüpfen.</translation>
     </message>
     <message>
         <location filename="../ui/magic/WriteNfcTagPage.qml" line="67"/>
@@ -11414,7 +11612,7 @@ Bitte benutze diese Funktion nur wenn Du sicher bist, dass es das ist was Du mö
     <message>
         <location filename="../ui/system/zwave/ZWaveAddNetworkPage.qml" line="81"/>
         <source>Please verify that the Z-Wave adapter is properly connected to a serial port and select the appropriate port.</source>
-        <translation>Bitte überprüfe ob der Z-Wave Adapter ordnungsgemäß an einer seriellen Schnittstelle verbunden ist und wähle die entsprechende Schnittstelle aus.</translation>
+        <translation>Bitte überprüfe, ob der Z-Wave Adapter ordnungsgemäß an einer seriellen Schnittstelle verbunden ist und wähle die entsprechende Schnittstelle aus.</translation>
     </message>
 </context>
 <context>
@@ -11442,7 +11640,7 @@ Bitte benutze diese Funktion nur wenn Du sicher bist, dass es das ist was Du mö
     <message>
         <location filename="../ui/system/zwave/ZWaveNetworkPage.qml" line="106"/>
         <source>The operation could not be started because the Z-Wave network is busy. Please try again later.</source>
-        <translation>Die Operation konnte nicht gestartet werden weil das Z-Wave Netzwerk gerade beschäftigt ist. Bitte versuche es später wieder.</translation>
+        <translation>Die Operation konnte nicht gestartet werden, weil das Z-Wave Netzwerk gerade beschäftigt ist. Bitte versuche es später wieder.</translation>
     </message>
     <message>
         <location filename="../ui/system/zwave/ZWaveNetworkPage.qml" line="109"/>
@@ -11457,7 +11655,7 @@ Bitte benutze diese Funktion nur wenn Du sicher bist, dass es das ist was Du mö
     <message>
         <location filename="../ui/system/zwave/ZWaveNetworkPage.qml" line="124"/>
         <source>The Z-Wave network is now accepting new devices for inclusion. Please start the pairing procedure from the Z-Wave device you want to add to the network. Check the device manual for further details.</source>
-        <translation>Das Z-Wave Netzwerk akzeptiert jetzt neue Geräte. Bitte starte die Verbindungs-Prozedur am Z-Wave Gerät welches in das Netzwerk eingebunden werden soll. Weitere Information findest Du im Handbuch des Gerätes.</translation>
+        <translation>Das Z-Wave Netzwerk akzeptiert jetzt neue Geräte. Bitte starte die Verbindungs-Prozedur am Z-Wave Gerät, welches in das Netzwerk eingebunden werden soll. Weitere Information findest du im Handbuch des Gerätes.</translation>
     </message>
     <message>
         <location filename="../ui/system/zwave/ZWaveNetworkPage.qml" line="137"/>
@@ -11467,7 +11665,7 @@ Bitte benutze diese Funktion nur wenn Du sicher bist, dass es das ist was Du mö
     <message>
         <location filename="../ui/system/zwave/ZWaveNetworkPage.qml" line="138"/>
         <source>The Z-Wave network is now accepting devices for exclusion. Please start the pairing procedure from the Z-Wave device you want to remove from the network. Check the device manual for further details.</source>
-        <translation>Z-Wave Geräte können jetzt vom Netzwerk abgemeldet werden. Bitte start die Verbindungsprozedur am Z-Wave Gerät welches aus dem Netzwerk entfernt werden soll. Weitere Informationen findest Du im Handbuch der Geräts.</translation>
+        <translation>Z-Wave Geräte können jetzt vom Netzwerk abgemeldet werden. Bitte starte die Verbindungsprozedur am Z-Wave Gerät, welches aus dem Netzwerk entfernt werden soll. Weitere Informationen findest du im Handbuch des Geräts.</translation>
     </message>
     <message>
         <location filename="../ui/system/zwave/ZWaveNetworkPage.qml" line="151"/>
@@ -11542,7 +11740,7 @@ Bitte benutze diese Funktion nur wenn Du sicher bist, dass es das ist was Du mö
     <message>
         <location filename="../ui/system/zwave/ZWaveNetworkPage.qml" line="270"/>
         <source>Unrecognized device</source>
-        <translation>Unerkanntes Gerät</translation>
+        <translation>Nicht erkanntes Gerät</translation>
     </message>
     <message>
         <location filename="../ui/system/zwave/ZWaveNetworkPage.qml" line="383"/>
@@ -11789,12 +11987,12 @@ Bitte benutze diese Funktion nur wenn Du sicher bist, dass es das ist was Du mö
     <message>
         <location filename="../ui/system/zwave/ZWaveSettingsPage.qml" line="72"/>
         <source>There are no Z-Wave networks set up yet. In order to use Z-Wave, create a Z-Wave network.</source>
-        <translation>Es sind noch keine Z-Wave Netzwerke eingerichtet. Erstelle ein Z-Wave Netzwerk um Z-Wave zu nutzen.</translation>
+        <translation>Es sind noch keine Z-Wave Netzwerke eingerichtet. Erstelle ein Z-Wave Netzwerk, um Z-Wave zu nutzen.</translation>
     </message>
     <message>
         <location filename="../ui/system/zwave/ZWaveSettingsPage.qml" line="73"/>
         <source>Z-Wave is not available on this system as no Z-Wave backend is installed.</source>
-        <translation>Z-Wave ist auf diesem System nicht verfügbar da kein Z-Wave Backend installiert ist.</translation>
+        <translation>Z-Wave ist auf diesem System nicht verfügbar, da kein Z-Wave Backend installiert ist.</translation>
     </message>
     <message>
         <location filename="../ui/system/zwave/ZWaveSettingsPage.qml" line="76"/>
@@ -11878,7 +12076,7 @@ Bitte benutze diese Funktion nur wenn Du sicher bist, dass es das ist was Du mö
     <message>
         <location filename="../ui/system/zigbee/ZigbeeAddNetworkPage.qml" line="58"/>
         <source>No ZigBee adapters or serial ports are available on this system. Connect a ZigBee adapter via USB or UART serial port.</source>
-        <translation>Es konnte kein ZigBee Adapter und keine serielle Schnittstelle auf diesem System gefunden werden. Verbinde einen ZigBee Adapter über USB oder den die serielle Schnittstelle (UART).</translation>
+        <translation>Es konnte kein ZigBee Adapter und keine serielle Schnittstelle auf diesem System gefunden werden. Verbinde einen ZigBee Adapter über USB oder die serielle Schnittstelle (UART).</translation>
     </message>
     <message>
         <location filename="../ui/system/zigbee/ZigbeeAddNetworkPage.qml" line="63"/>
@@ -11888,7 +12086,7 @@ Bitte benutze diese Funktion nur wenn Du sicher bist, dass es das ist was Du mö
     <message>
         <location filename="../ui/system/zigbee/ZigbeeAddNetworkPage.qml" line="70"/>
         <source>Please select the ZigBee adapter on which the new network will be created.</source>
-        <translation>Bitte wähle den ZigBee Adapter auf dem das Netzwerk erstellt wird.</translation>
+        <translation>Bitte wähle den ZigBee Adapter, auf dem das Netzwerk erstellt wird.</translation>
     </message>
     <message>
         <location filename="../ui/system/zigbee/ZigbeeAddNetworkPage.qml" line="97"/>
@@ -11898,7 +12096,7 @@ Bitte benutze diese Funktion nur wenn Du sicher bist, dass es das ist was Du mö
     <message>
         <location filename="../ui/system/zigbee/ZigbeeAddNetworkPage.qml" line="105"/>
         <source>Please verify that the ZigBee adapter is properly connected to a serial port and select the appropriate port.</source>
-        <translation>Bitte überprüfe ob der ZigBee Adapter korrekt verbunden ist und wähle die entsprechende Schnittstelle aus.</translation>
+        <translation>Bitte überprüfe, ob der ZigBee Adapter korrekt verbunden ist und wähle die entsprechende Schnittstelle aus.</translation>
     </message>
     <message>
         <location filename="../ui/system/zigbee/ZigbeeAddNetworkPage.qml" line="174"/>
@@ -11996,7 +12194,7 @@ Bitte benutze diese Funktion nur wenn Du sicher bist, dass es das ist was Du mö
     <message>
         <location filename="../ui/system/zigbee/ZigbeeNetworkPage.qml" line="148"/>
         <source>Updating</source>
-        <translation>Wird upgedated</translation>
+        <translation>Wird aktualisiert</translation>
     </message>
     <message>
         <location filename="../ui/system/zigbee/ZigbeeNetworkPage.qml" line="150"/>
@@ -12081,7 +12279,7 @@ Bitte benutze diese Funktion nur wenn Du sicher bist, dass es das ist was Du mö
     <message>
         <location filename="../ui/system/zigbee/ZigbeeNetworkPage.qml" line="295"/>
         <source>Unrecognized device</source>
-        <translation>Unerkanntes Gerät</translation>
+        <translation>Nicht erkanntes Gerät</translation>
     </message>
     <message>
         <location filename="../ui/system/zigbee/ZigbeeNetworkPage.qml" line="402"/>
@@ -12542,7 +12740,7 @@ Bitte benutze diese Funktion nur wenn Du sicher bist, dass es das ist was Du mö
         <location filename="../ui/system/zigbee/ZigbeeNodePage.qml" line="511"/>
         <location filename="../ui/system/zigbee/ZigbeeNodePage.qml" line="534"/>
         <source>Unrecognized device</source>
-        <translation>Unerkanntes Gerät</translation>
+        <translation>Nicht erkanntes Gerät</translation>
     </message>
     <message>
         <location filename="../ui/system/zigbee/ZigbeeNodePage.qml" line="546"/>
@@ -12562,7 +12760,7 @@ Bitte benutze diese Funktion nur wenn Du sicher bist, dass es das ist was Du mö
     <message>
         <location filename="../ui/system/zigbee/ZigbeeNodePage.qml" line="670"/>
         <source>The selected node is a sleepy device. Please wake up the device by pressing a button.</source>
-        <translation>Der ausgewählte Knoten ist ein schlafendes Gerät. Bitte drücke eine Taste am Gerät um es aufzuwecken.</translation>
+        <translation>Der ausgewählte Knoten ist ein schlafendes Gerät. Bitte drücke eine Taste am Gerät, um es aufzuwecken.</translation>
     </message>
     <message>
         <location filename="../ui/system/zigbee/ZigbeeNodePage.qml" line="202"/>
@@ -12656,7 +12854,7 @@ Bitte benutze diese Funktion nur wenn Du sicher bist, dass es das ist was Du mö
     <message>
         <location filename="../ui/system/zigbee/ZigbeeSettingsPage.qml" line="136"/>
         <source>Updating</source>
-        <translation>Wird upgedated</translation>
+        <translation>Wird aktualisiert</translation>
     </message>
     <message>
         <location filename="../ui/system/zigbee/ZigbeeSettingsPage.qml" line="138"/>
@@ -12749,12 +12947,12 @@ Bitte benutze diese Funktion nur wenn Du sicher bist, dass es das ist was Du mö
     <message>
         <location filename="../ruletemplates/messages.h" line="18"/>
         <source>Turn on a light while it&apos;s dark outside</source>
-        <translation>Ein Licht einschalten während es dunkel ist</translation>
+        <translation>Ein Licht einschalten, während es dunkel ist</translation>
     </message>
     <message>
         <location filename="../ruletemplates/messages.h" line="20"/>
         <source>Turn on a light when it gets dark outside</source>
-        <translation>Ein Licht einschalten wenn es dunkel wird</translation>
+        <translation>Ein Licht einschalten, wenn es dunkel wird</translation>
     </message>
     <message>
         <location filename="../ruletemplates/messages.h" line="22"/>
@@ -12829,17 +13027,17 @@ Bitte benutze diese Funktion nur wenn Du sicher bist, dass es das ist was Du mö
     <message>
         <location filename="../ruletemplates/messages.h" line="46"/>
         <source>Notify me when a thing gets disconnected</source>
-        <translation>Benachrichtige mich wenn ein Gerät die Verbindung verliert</translation>
+        <translation>Benachrichtige mich, wenn ein Gerät die Verbindung verliert</translation>
     </message>
     <message>
         <location filename="../ruletemplates/messages.h" line="48"/>
         <source>Notify me when a thing connects</source>
-        <translation>Benachrichtige mich wenn sich ein Gerät verbindet</translation>
+        <translation>Benachrichtige mich, wenn sich ein Gerät verbindet</translation>
     </message>
     <message>
         <location filename="../ruletemplates/messages.h" line="44"/>
         <source>Notify me when something dries out</source>
-        <translation>Benachrichtigung wenn etwas austrocknet</translation>
+        <translation>Benachrichtigung, wenn etwas austrocknet</translation>
     </message>
 </context>
 <context>
@@ -12875,12 +13073,12 @@ Bitte benutze diese Funktion nur wenn Du sicher bist, dass es das ist was Du mö
     <message>
         <location filename="../ruletemplates/messages.h" line="60"/>
         <source>Charge my car while producing energy</source>
-        <translation>Fahrzeug laden während Strom erzeugt wird</translation>
+        <translation>Fahrzeug laden, während Strom erzeugt wird</translation>
     </message>
     <message>
         <location filename="../ruletemplates/messages.h" line="62"/>
         <source>Turn on heating while producing energy</source>
-        <translation>Heizung einschalten während Strom erzeugt wird</translation>
+        <translation>Heizung einschalten, während Strom erzeugt wird</translation>
     </message>
 </context>
 <context>
@@ -12888,7 +13086,7 @@ Bitte benutze diese Funktion nur wenn Du sicher bist, dass es das ist was Du mö
     <message>
         <location filename="../ruletemplates/messages.h" line="66"/>
         <source>Set temperature while I&apos;m home</source>
-        <translation>Temperatur einstellen während ich zuhause bin</translation>
+        <translation>Temperatur einstellen, während ich zuhause bin</translation>
     </message>
 </context>
 <context>
@@ -12937,17 +13135,17 @@ Bitte benutze diese Funktion nur wenn Du sicher bist, dass es das ist was Du mö
     <message>
         <location filename="../ruletemplates/messages.h" line="19"/>
         <source>Turn on %1 while it&apos;s dark outside</source>
-        <translation>%1 einschalten während es draußen dunkel ist</translation>
+        <translation>%1 einschalten, während es draußen dunkel ist</translation>
     </message>
     <message>
         <location filename="../ruletemplates/messages.h" line="21"/>
         <source>Turn on %1 when it gets dark outside (%0)</source>
-        <translation>Schalte %1 ein wenn es draußen dunkel wird (%0)</translation>
+        <translation>Schalte %1 ein, wenn es draußen dunkel wird (%0)</translation>
     </message>
     <message>
         <location filename="../ruletemplates/messages.h" line="23"/>
         <source>Turn on all lights when it gets dark outside</source>
-        <translation>Alle Lichter einschalten wenn es draußen dunkel wird</translation>
+        <translation>Alle Lichter einschalten, wenn es draußen dunkel wird</translation>
     </message>
 </context>
 <context>
@@ -12955,7 +13153,7 @@ Bitte benutze diese Funktion nur wenn Du sicher bist, dass es das ist was Du mö
     <message>
         <location filename="../ruletemplates/messages.h" line="25"/>
         <source>Alert %1 when someone is at %0</source>
-        <translation>Signal bei %1 wenn jemand bei %0 ist</translation>
+        <translation>Signal bei %1, wenn jemand bei %0 ist</translation>
     </message>
 </context>
 <context>
@@ -13027,7 +13225,7 @@ Bitte benutze diese Funktion nur wenn Du sicher bist, dass es das ist was Du mö
     <message>
         <location filename="../ruletemplates/messages.h" line="45"/>
         <source>Notify %1 when %0 dries out</source>
-        <translation>Benachrichtige %1 wenn %0 austrocknet</translation>
+        <translation>Benachrichtige %1, wenn %0 austrocknet</translation>
     </message>
 </context>
 <context>
@@ -13035,22 +13233,22 @@ Bitte benutze diese Funktion nur wenn Du sicher bist, dass es das ist was Du mö
     <message>
         <location filename="../ruletemplates/messages.h" line="51"/>
         <source>Turn on %1 while %0 reports presence</source>
-        <translation>%1 einschalten während %0 Anwesenheit registriert</translation>
+        <translation>%1 einschalten, während %0 Anwesenheit registriert</translation>
     </message>
     <message>
         <location filename="../ruletemplates/messages.h" line="53"/>
         <source>Turn off %1 when %0 reports leaving</source>
-        <translation>%1 ausschalten wenn %0 verlassen wird</translation>
+        <translation>%1 ausschalten, wenn %0 verlassen wird</translation>
     </message>
     <message>
         <location filename="../ruletemplates/messages.h" line="55"/>
         <source>Turn off everything when %0 reports leaving</source>
-        <translation>Alles ausschalten wenn %0 verlassen wird</translation>
+        <translation>Alles ausschalten, wenn %0 verlassen wird</translation>
     </message>
     <message>
         <location filename="../ruletemplates/messages.h" line="57"/>
         <source>Turn off all lights when %0 reports leaving</source>
-        <translation>Alle Lichter ausschalten wenn %0 verlassen wird</translation>
+        <translation>Alle Lichter ausschalten, wenn %0 verlassen wird</translation>
     </message>
     <message>
         <location filename="../ruletemplates/messages.h" line="59"/>
@@ -13084,7 +13282,30 @@ Bitte benutze diese Funktion nur wenn Du sicher bist, dass es das ist was Du mö
     <message>
         <location filename="../ruletemplates/messages.h" line="67"/>
         <source>Set temperature while I&apos;m home</source>
-        <translation>Setze Temperatur während ich zuhause bin</translation>
+        <translation>Setze Temperatur, während ich zuhause bin</translation>
+    </message>
+</context>
+<context>
+    <name>NetworkSettingsFilterPage</name>
+    <message>
+        <source>Network settings options</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Show all network interfaces</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Loopback, bridge and unknown network interfaces are hidden otherwise</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Show dangerous options</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Show options to disable networking or WiFi and to disconnect network interfaces</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 </TS>

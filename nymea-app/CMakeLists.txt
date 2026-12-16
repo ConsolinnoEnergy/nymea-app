@@ -292,6 +292,7 @@ if(IOS)
         "-framework CoreLocation"
         "-framework CoreBluetooth"
         "-framework UserNotifications"
+        "-framework Network"
     )
 
     # See NYMEA_ENABLE_PHONE_NFC comment near the top of the top-level

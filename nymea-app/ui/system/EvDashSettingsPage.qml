@@ -23,6 +23,7 @@
 * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * */
 
 import QtQuick
+import "WebInterfaceUrls.js" as WebInterfaceUrls
 import QtQuick.Controls
 import QtQuick.Layouts
 
@@ -38,14 +39,7 @@ SettingsPageBase {
 
     readonly property string serverIpAddress: resolveServerIpAddress()
     readonly property var webServerConfiguration: resolveWebServerConfiguration()
-    readonly property string dashboardUrl: {
-        if (root.serverIpAddress === "" || root.webServerConfiguration === null) {
-            return ""
-        }
-
-        var protocol = root.webServerConfiguration.sslEnabled ? "https" : "http"
-        return protocol + "://" + root.serverIpAddress + ":" + root.webServerConfiguration.port + "/evdash"
-    }
+    readonly property string dashboardUrl: WebInterfaceUrls.interfaceUrl(root.serverIpAddress, root.webServerConfiguration, "evdash")
 
     function normalizeAddress(address) {
         if (!address)
@@ -81,6 +75,20 @@ SettingsPageBase {
     }
 
     function resolveServerIpAddress() {
+        // The address the app is connected to is known to be reachable from here
+        var connection = _engine.jsonRpcClient.currentConnection
+        if (connection && (connection.bearerType === Connection.BearerTypeLan || connection.bearerType === Connection.BearerTypeLoopback)
+                && WebInterfaceUrls.isIpv4Address(connection.hostAddress)) {
+            return connection.hostAddress
+        }
+
+        if (networkInfo.supported && !networkInfo.loading && root.interfacesRevision >= 0) {
+            var interfaceAddress = WebInterfaceUrls.interfaceAddress(networkInfo.interfaces)
+            if (interfaceAddress !== "")
+                return interfaceAddress
+        }
+
+        // Servers without the Network API only report addresses through NetworkManager
         var address = root.getActiveIpv4Address(networkManager.wiredNetworkDevices)
         if (address !== "") {
             console.log("--> server IP (LAN):", address)
@@ -94,42 +102,10 @@ SettingsPageBase {
         return address
     }
 
-    function preferredConfiguration(currentConfiguration, candidateConfiguration) {
-        if (currentConfiguration === null)
-            return candidateConfiguration
-
-        // Prefer non-SSL to avoid local self-signed certificate issues.
-        if (currentConfiguration.sslEnabled && !candidateConfiguration.sslEnabled)
-            return candidateConfiguration
-
-        return currentConfiguration
-    }
-
     function resolveWebServerConfiguration() {
         if (!evDashManager.engine || !evDashManager.engine.nymeaConfiguration)
             return null
-
-        var exactMatchConfiguration = null
-        var wildcardConfiguration = null
-
-        for (var i = 0; i < evDashManager.engine.nymeaConfiguration.webServerConfigurations.count; i++) {
-            var configuration = evDashManager.engine.nymeaConfiguration.webServerConfigurations.get(i)
-            console.log("--->", (configuration.sslEnabled ? "https" : "http"), configuration.address, configuration.port)
-
-            if (!configuration || configuration.address === "127.0.0.1")
-                continue
-
-            if (configuration.address === root.serverIpAddress) {
-                exactMatchConfiguration = root.preferredConfiguration(exactMatchConfiguration, configuration)
-                continue
-            }
-
-            if (configuration.address === "0.0.0.0") {
-                wildcardConfiguration = root.preferredConfiguration(wildcardConfiguration, configuration)
-            }
-        }
-
-        return exactMatchConfiguration !== null ? exactMatchConfiguration : wildcardConfiguration
+        return WebInterfaceUrls.selectConfiguration(evDashManager.engine.nymeaConfiguration.webServerConfigurations, root.serverIpAddress)
     }
 
     header: NymeaHeader {
@@ -153,6 +129,21 @@ SettingsPageBase {
     NetworkManager {
         id: networkManager
         engine: _engine
+    }
+
+    NetworkInfo {
+        id: networkInfo
+        engine: _engine
+    }
+
+    // Bumped on every interface snapshot change so the address binding re-evaluates
+    property int interfacesRevision: 0
+    Connections {
+        target: networkInfo.interfaces
+        function onDataChanged() { root.interfacesRevision++ }
+        function onRowsInserted() { root.interfacesRevision++ }
+        function onRowsRemoved() { root.interfacesRevision++ }
+        function onModelReset() { root.interfacesRevision++ }
     }
 
     Component {
@@ -244,7 +235,7 @@ SettingsPageBase {
         Layout.fillWidth: true
         Layout.margins: Style.margins
         wrapMode: Text.WordWrap
-        visible: evDashManager.enabled && root.serverIpAddress === ""
+        visible: evDashManager.enabled && root.serverIpAddress === "" && !networkInfo.loading
         color: "red"
         text: qsTr("No active LAN IPv4 address was found in the network settings.")
     }

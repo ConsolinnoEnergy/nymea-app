@@ -75,6 +75,8 @@ private:
     void generateImpactFeedback();
     void generateNotificationFeedback();
 
+    void disableShakeToEdit();
+
     void applyPanelColors();
     void updateSafeAreaPadding();
 
