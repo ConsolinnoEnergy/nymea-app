@@ -551,6 +551,7 @@ void JsonRpcClient::onInterfaceConnectedChanged(bool connected)
         m_authenticationRequired = false;
         m_authenticated = false;
         resetParser();
+        clearPendingReplies();
         m_serverQtVersion.clear();
         m_serverQtBuildVersion.clear();
         if (m_connected) {
@@ -561,6 +562,8 @@ void JsonRpcClient::onInterfaceConnectedChanged(bool connected)
         qCInfo(dcJsonRpc()) << "JsonRpcClient: Transport connected. Starting handshake.";
         // Clear anything that might be left in the buffer from a previous connection.
         resetParser();
+        // Commands sent while disconnected never reached the server.
+        clearPendingReplies();
 
         // Load token for this host
         QSettings settings;
@@ -590,6 +593,20 @@ void JsonRpcClient::resetParser()
     // Messages still in flight from the previous connection are dropped by their outdated generation
     m_parser->setLatestGeneration(++m_parserGeneration);
     emit parserResetRequested(m_parserGeneration);
+}
+
+void JsonRpcClient::clearPendingReplies()
+{
+    // Responses for these commands are dropped by the parser generation check, so the
+    // replies would otherwise stay pending forever.
+    if (!m_replies.isEmpty()) {
+        qCInfo(dcJsonRpc()) << "Dropping" << m_replies.count() << "pending replies from the previous connection.";
+    }
+    for (JsonRpcReply *reply : std::as_const(m_replies)) {
+        reply->deleteLater();
+    }
+    m_replies.clear();
+    m_commandSendTimes.clear();
 }
 
 void JsonRpcClient::messageReceived(const QVariantMap &dataMap, int generation)
