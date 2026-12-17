@@ -122,6 +122,48 @@ static QString redactSensitiveArgument(const QString &argument)
 }
 
 
+// Called after the log controller so the results end up in the log file. Only the
+// early error dialogs before it load them in advance, those processes exit right away.
+static void installTranslations()
+{
+    static bool installed = false;
+    if (installed) {
+        return;
+    }
+    installed = true;
+
+    QDir dir(QLibraryInfo::path(QLibraryInfo::TranslationsPath));
+    const auto locale = QLocale::system().name().section('_', 0, 0);
+    const auto entryInfoList = dir.entryInfoList(QStringList() << "*_" + locale + ".qm", QDir::Files);
+    for (const auto &fi : entryInfoList) {
+        const auto translator = new QTranslator(qApp);
+        if (translator->load(fi.absoluteFilePath())) {
+            qCInfo(dcApplication()) << "Loaded translations from" << fi.fileName();
+            qApp->installTranslator(translator);
+        } else {
+            qCWarning(dcApplication()) << "Failed to load translations from" << fi.fileName();
+            translator->deleteLater();
+        }
+    }
+
+    QStringList loadedTranslations;
+    foreach (const QFileInfo &qmFile, QDir(":/translations").entryInfoList({"*.qm"})) {
+        if (loadedTranslations.contains(qmFile.baseName())) {
+            continue;
+        }
+        QTranslator *translator = new QTranslator(qApp);
+        bool loadResult = translator->load(qmFile.baseName() + "." + QLocale().name(), ":/translations");
+        if (loadResult) {
+            qCInfo(dcApplication()) << "Loaded translations from" << qmFile.baseName() + "." + QLocale().name();
+            qApp->installTranslator(translator);
+            loadedTranslations.append(qmFile.baseName());
+        } else {
+            qCWarning(dcApplication()) << "Failed to load translations from" << qmFile.baseName() + "." + QLocale().name();
+            translator->deleteLater();
+        }
+    }
+}
+
 int main(int argc, char *argv[])
 {
     QElapsedTimer startupTimer;
@@ -172,38 +214,6 @@ int main(int argc, char *argv[])
     parser.addOption(splashOption);
     parser.process(application);
 
-    // Loaded before the instance handling so its error messages are translated too.
-    QDir dir(QLibraryInfo::path(QLibraryInfo::TranslationsPath));
-    const auto locale = QLocale::system().name().section('_', 0, 0);
-    const auto entryInfoList = dir.entryInfoList(QStringList() << "*_" + locale + ".qm", QDir::Files);
-    for (const auto &fi : entryInfoList) {
-        const auto translator = new QTranslator(&application);
-        if (translator->load(fi.absoluteFilePath())) {
-            qCInfo(dcApplication()) << "Loaded translations from" << fi.fileName();
-            application.installTranslator(translator);
-        } else {
-            qCWarning(dcApplication()) << "Failed to load translations from" << fi.fileName();
-            translator->deleteLater();
-        }
-    }
-
-    QStringList loadedTranslations;
-    foreach (const QFileInfo &qmFile, QDir(":/translations").entryInfoList({"*.qm"})) {
-        if (loadedTranslations.contains(qmFile.baseName())) {
-            continue;
-        }
-        QTranslator *translator = new QTranslator(&application);
-        bool loadResult = translator->load(qmFile.baseName() + "." + QLocale().name(), ":/translations");
-        if (loadResult) {
-            qCInfo(dcApplication()) << "Loaded translations from" << qmFile.baseName() + "." + QLocale().name();
-            application.installTranslator(translator);
-            loadedTranslations.append(qmFile.baseName());
-        } else {
-            qCWarning(dcApplication()) << "Failed to load translations from" << qmFile.baseName() + "." + QLocale().name();
-            translator->deleteLater();
-        }
-    }
-
     // Everything in this block must happen before the first QSettings access or log file rotation,
     // i.e. before AppLogController::instance().
     SupportSession supportSession;
@@ -212,6 +222,7 @@ int main(int argc, char *argv[])
     const QString deepLink = SupportSession::findDeepLink(application.arguments(), QStringLiteral(DEEP_LINK_SCHEME));
     if (!deepLink.isEmpty()) {
         if (!supportSession.begin(deepLink)) {
+            installTranslations();
             QMessageBox::critical(nullptr, application.applicationName(),
                                   QCoreApplication::translate("main", "The support session could not be started."));
             return 1;
@@ -223,6 +234,7 @@ int main(int argc, char *argv[])
         case AppInstance::RoleUnreachable:
             // Starting anyway would run two instances on the same settings and log files
             appInstance.logStatus();
+            installTranslations();
             QMessageBox::warning(nullptr, application.applicationName(),
                                  QCoreApplication::translate("main", "The app is already running but does not respond. Please close it and try again."));
             return 1;
@@ -278,6 +290,8 @@ int main(int argc, char *argv[])
             PlatformHelper::instance()->notificationActionReceived(QUrlQuery(QUrl(argument).query()).queryItemValue("nymeaData"));
         }
     }
+
+    installTranslations();
 
     Nymea::Core::registerQmlTypes();
     Nymea::AirConditioning::registerQmlTypes();
