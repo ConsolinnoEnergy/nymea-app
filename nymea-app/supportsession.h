@@ -63,8 +63,6 @@ public:
     static QStringList pruneLogs(const QString &logDirectory, const QString &applicationName, int keep);
     // User settings carried over into the session (look & feel and log levels only).
     static QVariantMap importedSettings(const QSettings &source);
-    // Raises the given log level map so that connection diagnostics are always captured.
-    static QVariantMap sessionLogLevels(const QVariantMap &userLevels);
 
 private:
     void removeStaleSettingsDirectories() const;

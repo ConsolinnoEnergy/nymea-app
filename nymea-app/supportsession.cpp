@@ -53,16 +53,6 @@ const QStringList importedKeys = {
     "shownPopups/shownVersions",
 };
 
-const QStringList sessionInfoCategories = {
-    "Application",
-    "AppInstance",
-    "SupportSession",
-    "DirectConnect",
-    "NymeaConnection",
-    "TunnelProxyRemoteConnection",
-    "JsonRpc",
-};
-
 QString settingsDirectoryPrefix()
 {
     return QCoreApplication::applicationName() + "-support-";
@@ -145,9 +135,8 @@ bool SupportSession::begin(const QString &deepLink)
         }
         // A support session always writes a log file, independent of the user's choice
         sessionSettings.setValue("AppLoggingEnabled", true);
-        const QVariantMap levels = sessionLogLevels(userLogLevels);
         sessionSettings.beginGroup("LoggingLevels");
-        for (auto it = levels.constBegin(); it != levels.constEnd(); ++it) {
+        for (auto it = userLogLevels.constBegin(); it != userLogLevels.constEnd(); ++it) {
             sessionSettings.setValue(it.key(), it.value());
         }
         sessionSettings.endGroup();
@@ -207,19 +196,6 @@ QVariantMap SupportSession::importedSettings(const QSettings &source)
     foreach (const QString &key, importedKeys) {
         if (source.contains(key)) {
             result.insert(key, source.value(key));
-        }
-    }
-    return result;
-}
-
-QVariantMap SupportSession::sessionLogLevels(const QVariantMap &userLevels)
-{
-    QVariantMap result = userLevels;
-    foreach (const QString &category, sessionInfoCategories) {
-        bool ok = false;
-        const int level = result.value(category).toInt(&ok);
-        if (!ok || level < AppLogController::LogLevelInfo) {
-            result.insert(category, AppLogController::LogLevelInfo);
         }
     }
     return result;
