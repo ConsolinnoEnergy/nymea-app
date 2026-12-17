@@ -57,6 +57,11 @@ public:
     static QObject* appLogControllerProvider(QQmlEngine *engine, QJSEngine *scriptEngine);
     static AppLogController* instance();
 
+    static QString logDirectory();
+    // Writes the log to <logDirectory>/<baseName>.log instead of <appName>.log,
+    // without rotating existing files. Must be called before instance().
+    static void setLogFileBaseName(const QString &baseName);
+
     bool enabled() const;
     void setEnabled(bool enabled);
 
@@ -81,12 +86,15 @@ private:
     explicit AppLogController(QObject *parent = nullptr);
 
     static QtMessageHandler s_oldLogMessageHandler;
+    static QString s_logFileBaseName;
     static void logMessageHandler(QtMsgType type, const QMessageLogContext &context, const QString &message);
 
     Q_INVOKABLE void append(const QString &category, const QString &message, AppLogController::LogLevel level);
 
     void updateFilters();
     void openLogFile();
+    void rotateLogFiles();
+    QString logFileBaseName() const;
 
     QHash<QString, LogLevel> m_logLevels;
 

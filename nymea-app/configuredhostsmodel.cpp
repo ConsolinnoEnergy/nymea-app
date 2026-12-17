@@ -23,6 +23,7 @@
 * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * */
 
 #include "configuredhostsmodel.h"
+#include "supportsession.h"
 
 #include <QDir>
 #include <QSettings>
@@ -34,6 +35,12 @@ Q_DECLARE_LOGGING_CATEGORY(dcApplication)
 
 ConfiguredHostsModel::ConfiguredHostsModel(QObject *parent) : QAbstractListModel(parent)
 {
+    // A support session only ever handles the single device it was started for
+    if (SupportSession::isActive()) {
+        createEphemeralHost();
+        return;
+    }
+
     QSettings settings;
     settings.beginGroup("ConfiguredHosts");
     foreach (const QString &childGroup, settings.childGroups()) {

@@ -1,5 +1,7 @@
 set(NYMEA_APP_SOURCES
     main.cpp
+    appinstance.cpp
+    supportsession.cpp
     configuredhostsmodel.cpp
     dashboard/dashboarditem.cpp
     dashboard/dashboardmodel.cpp
@@ -15,6 +17,8 @@ set(NYMEA_APP_SOURCES
 )
 
 set(NYMEA_APP_HEADERS
+    appinstance.h
+    supportsession.h
     configuredhostsmodel.h
     dashboard/dashboarditem.h
     dashboard/dashboardmodel.h

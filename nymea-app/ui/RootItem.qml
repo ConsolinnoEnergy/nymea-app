@@ -196,7 +196,9 @@ Item {
                     Binding {
                         target: nymeaDiscovery
                         property: "discovering"
-                        value: engine.jsonRpcClient.currentHost === null
+                        // A support session connects through the tunnel proxy only
+                        value: !supportSession
+                               && engine.jsonRpcClient.currentHost === null
                                && (PlatformPermissions.localNetworkPermission === PlatformPermissions.PermissionStatusGranted
                                    // Keep iOS discovery strictly permission-gated. On other platforms, retain
                                    // discovery for existing installations whose hosts predate permission handling.
@@ -406,12 +408,14 @@ Item {
 
                     Timer { running: true; repeat: false; interval: 3000; onTriggered: PlatformHelper.hideSplashScreen(); }
 
-                    // Overlay hook for the direct connect deep link handoff.
-                    // The type is only registered by the Consolinno overlay, so
+                    // Overlay hook for the direct connect deep link handoff in a support
+                    // session. The type is only registered by the Consolinno overlay, so
                     // upstream builds skip the loader without a missing-file error.
                     Loader {
                         id: directConnectHook
-                        active: index === 0 && typeof DirectConnect !== "undefined"
+                        anchors.fill: parent
+                        z: 1
+                        active: supportSession && configuredHost.ephemeral && typeof DirectConnect !== "undefined"
                         source: "qrc:/ui/overlay/DirectConnectHook.qml"
                         onLoaded: {
                             item.engine = engine

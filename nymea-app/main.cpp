@@ -42,6 +42,7 @@
 #include <QOperatingSystemVersion>
 #include <QWindow>
 #include <QElapsedTimer>
+#include <QMessageBox>
 
 #ifdef Q_OS_WIN
 #define WIN32_LEAN_AND_MEAN
@@ -75,6 +76,8 @@
 #include "dashboard/dashboarditem.h"
 #include "mouseobserver.h"
 #include "configuredhostsmodel.h"
+#include "appinstance.h"
+#include "supportsession.h"
 #include "utils/qhashqml.h"
 #include "utils/privacypolicyhelper.h"
 #include "config.h"
@@ -87,6 +90,12 @@
 
 #ifdef HAVE_WEBVIEW
 #include <QtWebView>
+#endif
+
+// Desktop platforms where every app start is a new process: keep regular starts to a
+// single instance and run deep links as isolated support sessions.
+#if defined(Q_OS_WIN) || (defined(Q_OS_LINUX) && !defined(Q_OS_ANDROID))
+#define NYMEA_DESKTOP_INSTANCE_HANDLING
 #endif
 
 NYMEA_LOGGING_CATEGORY(dcApplication, "Application")
@@ -163,9 +172,78 @@ int main(int argc, char *argv[])
     parser.addOption(splashOption);
     parser.process(application);
 
+    // Loaded before the instance handling so its error messages are translated too.
+    QDir dir(QLibraryInfo::path(QLibraryInfo::TranslationsPath));
+    const auto locale = QLocale::system().name().section('_', 0, 0);
+    const auto entryInfoList = dir.entryInfoList(QStringList() << "*_" + locale + ".qm", QDir::Files);
+    for (const auto &fi : entryInfoList) {
+        const auto translator = new QTranslator(&application);
+        if (translator->load(fi.absoluteFilePath())) {
+            qCInfo(dcApplication()) << "Loaded translations from" << fi.fileName();
+            application.installTranslator(translator);
+        } else {
+            qCWarning(dcApplication()) << "Failed to load translations from" << fi.fileName();
+            translator->deleteLater();
+        }
+    }
+
+    QStringList loadedTranslations;
+    foreach (const QFileInfo &qmFile, QDir(":/translations").entryInfoList({"*.qm"})) {
+        if (loadedTranslations.contains(qmFile.baseName())) {
+            continue;
+        }
+        QTranslator *translator = new QTranslator(&application);
+        bool loadResult = translator->load(qmFile.baseName() + "." + QLocale().name(), ":/translations");
+        if (loadResult) {
+            qCInfo(dcApplication()) << "Loaded translations from" << qmFile.baseName() + "." + QLocale().name();
+            application.installTranslator(translator);
+            loadedTranslations.append(qmFile.baseName());
+        } else {
+            qCWarning(dcApplication()) << "Failed to load translations from" << qmFile.baseName() + "." + QLocale().name();
+            translator->deleteLater();
+        }
+    }
+
+    // Everything in this block must happen before the first QSettings access or log file rotation,
+    // i.e. before AppLogController::instance().
+    SupportSession supportSession;
+    AppInstance appInstance;
+#ifdef NYMEA_DESKTOP_INSTANCE_HANDLING
+    const QString deepLink = SupportSession::findDeepLink(application.arguments(), QStringLiteral(DEEP_LINK_SCHEME));
+    if (!deepLink.isEmpty()) {
+        if (!supportSession.begin(deepLink)) {
+            QMessageBox::critical(nullptr, application.applicationName(),
+                                  QCoreApplication::translate("main", "The support session could not be started."));
+            return 1;
+        }
+    } else {
+        switch (appInstance.acquire()) {
+        case AppInstance::RoleSecondary:
+            return 0;
+        case AppInstance::RoleUnreachable:
+            // Starting anyway would run two instances on the same settings and log files
+            appInstance.logStatus();
+            QMessageBox::warning(nullptr, application.applicationName(),
+                                 QCoreApplication::translate("main", "The app is already running but does not respond. Please close it and try again."));
+            return 1;
+        case AppInstance::RolePrimary:
+        case AppInstance::RoleUnguarded:
+            break;
+        }
+    }
+#endif
 
     // Initialize app log controller as early as possible, but after setting app name and printing initial startup info
     AppLogController::instance();
+
+    if (SupportSession::isActive()) {
+        supportSession.logHeader();
+    }
+#ifdef NYMEA_DESKTOP_INSTANCE_HANDLING
+    else {
+        appInstance.logStatus();
+    }
+#endif
 
     qCInfo(dcApplication()) << "-->" << application.applicationName() << APP_VERSION << QDateTime::currentDateTime().toString();
     QStringList redactedArguments;
@@ -198,37 +276,6 @@ int main(int argc, char *argv[])
     foreach (const QString &argument, application.arguments()) {
         if (argument.startsWith("nymea://notification")) {
             PlatformHelper::instance()->notificationActionReceived(QUrlQuery(QUrl(argument).query()).queryItemValue("nymeaData"));
-        }
-    }
-
-    QDir dir(QLibraryInfo::path(QLibraryInfo::TranslationsPath));
-    const auto locale = QLocale::system().name().section('_', 0, 0);
-    const auto entryInfoList = dir.entryInfoList(QStringList() << "*_" + locale + ".qm", QDir::Files);
-    for (const auto &fi : entryInfoList) {
-        const auto translator = new QTranslator(&application);
-        if (translator->load(fi.absoluteFilePath())) {
-            qCInfo(dcApplication()) << "Loaded translations from" << fi.fileName();
-            application.installTranslator(translator);
-        } else {
-            qCWarning(dcApplication()) << "Failed to load translations from" << fi.fileName();
-            translator->deleteLater();
-        }
-    }
-
-    QStringList loadedTranslations;
-    foreach (const QFileInfo &qmFile, QDir(":/translations").entryInfoList({"*.qm"})) {
-        if (loadedTranslations.contains(qmFile.baseName())) {
-            continue;
-        }
-        QTranslator *translator = new QTranslator(&application);
-        bool loadResult = translator->load(qmFile.baseName() + "." + QLocale().name(), ":/translations");
-        if (loadResult) {
-            qCInfo(dcApplication()) << "Loaded translations from" << qmFile.baseName() + "." + QLocale().name();
-            application.installTranslator(translator);
-            loadedTranslations.append(qmFile.baseName());
-        } else {
-            qCWarning(dcApplication()) << "Failed to load translations from" << qmFile.baseName() + "." + QLocale().name();
-            translator->deleteLater();
         }
     }
 
@@ -347,6 +394,7 @@ int main(int argc, char *argv[])
     engine->rootContext()->setContextProperty("systemProductType", QSysInfo::productType());
 
     engine->rootContext()->setContextProperty("useVirtualKeyboard", qgetenv("QT_IM_MODULE") == "qtvirtualkeyboard");
+    engine->rootContext()->setContextProperty("supportSession", SupportSession::isActive());
 
 
 
@@ -354,6 +402,17 @@ int main(int argc, char *argv[])
 
     engine->load(QUrl(QLatin1String("qrc:/ui/Nymea.qml")));
     qCInfo(dcApplication()) << "UI loaded" << startupTimer.elapsed() << "ms after start";
+
+#ifdef NYMEA_DESKTOP_INSTANCE_HANDLING
+    if (appInstance.role() == AppInstance::RolePrimary) {
+        QObject::connect(&appInstance, &AppInstance::activationRequested, engine, [engine](const QByteArray &activationToken) {
+            AppInstance::activateWindow(qobject_cast<QWindow*>(engine->rootObjects().value(0)), activationToken);
+        });
+    }
+    if (!SupportSession::isActive()) {
+        AppInstance::registerUrlSchemeHandler(QStringLiteral(DEEP_LINK_SCHEME));
+    }
+#endif
 
 #ifdef Q_OS_IOS
     if (!engine->rootObjects().isEmpty()) {

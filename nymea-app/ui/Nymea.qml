@@ -47,7 +47,7 @@ ApplicationWindow {
     minimumHeight: 580
     visibility: kioskMode ? ApplicationWindow.FullScreen : settings.viewMode
     color: Material.background
-    title: Configuration.appName
+    title: supportSession ? qsTr("%1 – Support session").arg(Configuration.appName) : Configuration.appName
 
     Material.theme: NymeaUtils.isDark(Style.backgroundColor) ? Material.Dark : Material.Light
     Material.background: Style.backgroundColor
