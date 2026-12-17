@@ -420,8 +420,6 @@ Item {
                         onLoaded: {
                             item.engine = engine
                             item.nymeaDiscovery = nymeaDiscovery
-                            item.configuredHostsModel = configuredHostsModel
-                            item.rootItem = root
                         }
                     }
 
