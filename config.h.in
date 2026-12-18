@@ -29,5 +29,7 @@
 #define APP_REVISION "@APP_REVISION@"
 #define APPLICATION_NAME "@APPLICATION_NAME@"
 #define ORGANISATION_NAME "@ORGANISATION_NAME@"
+// URL scheme of the support session deep link. Empty disables the feature.
+#define DEEP_LINK_SCHEME "@NYMEA_DEEP_LINK_SCHEME@"
 
 #endif

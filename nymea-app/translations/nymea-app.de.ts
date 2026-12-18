@@ -5665,6 +5665,19 @@ Bitte stelle sicher, dass du eine Sicherungskopie deiner Konfigurationen hast. D
     </message>
 </context>
 <context>
+    <name>main</name>
+    <message>
+        <location filename="../main.cpp" line="216"/>
+        <source>The support session could not be started.</source>
+        <translation>Die Support-Sitzung konnte nicht gestartet werden.</translation>
+    </message>
+    <message>
+        <location filename="../main.cpp" line="227"/>
+        <source>The app is already running but does not respond. Please close it and try again.</source>
+        <translation>Die App läuft bereits, reagiert aber nicht. Bitte schließen Sie sie und versuchen Sie es erneut.</translation>
+    </message>
+</context>
+<context>
     <name>MainMenu</name>
     <message>
         <location filename="../ui/MainMenu.qml" line="348"/>
@@ -7385,6 +7398,16 @@ Die Versuchsdauer muss mindestens 10 ms betragen.</translation>
 </context>
 <context>
     <name>Nymea</name>
+    <message>
+        <location filename="../ui/Nymea.qml" line="54"/>
+        <source>%1 – Support session</source>
+        <translation>%1 – Support-Sitzung</translation>
+    </message>
+    <message>
+        <location filename="../ui/Nymea.qml" line="55"/>
+        <source>Support session</source>
+        <translation>Support-Sitzung</translation>
+    </message>
     <message>
         <location filename="../ui/Nymea.qml" line="197"/>
         <source>Lighting</source>

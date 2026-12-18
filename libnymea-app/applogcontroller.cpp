@@ -34,6 +34,7 @@
 #include "logging.h"
 
 QtMessageHandler AppLogController::s_oldLogMessageHandler = nullptr;
+QString AppLogController::s_logFileBaseName;
 
 
 AppLogController::LogLevel AppLogController::qtMsgTypeToLogLevel(QtMsgType msgType)
@@ -95,9 +96,14 @@ AppLogController::AppLogController(QObject *parent) : QObject(parent)
     foreach (const QString &category, nymeaLoggingCategories()) {
         m_logLevels[category] = static_cast<LogLevel>(settings.value(category, LogLevelWarning).toInt());
     }
-    // Unless specified otherwise by the user, Application info messages are enabled by default for basic information
-    if (!settings.childKeys().contains("Application")) {
-        m_logLevels["Application"] = LogLevelInfo;
+    // Unless specified otherwise by the user, info messages of these categories are enabled
+    // by default: basic application information, the instance handling on startup and the
+    // security relevant support session / direct connect handoff.
+    const QStringList defaultInfoCategories = {"Application", "AppInstance", "SupportSession", "DirectConnect"};
+    foreach (const QString &category, defaultInfoCategories) {
+        if (!settings.childKeys().contains(category)) {
+            m_logLevels[category] = LogLevelInfo;
+        }
     }
     settings.endGroup();
 
@@ -157,21 +163,32 @@ void AppLogController::setLogLevel(const QString &category, AppLogController::Lo
     updateFilters();
 }
 
-QString AppLogController::logPath() const
+QString AppLogController::logDirectory()
 {
     return QStandardPaths::writableLocation(QStandardPaths::CacheLocation) + "/logs/";
 }
 
+void AppLogController::setLogFileBaseName(const QString &baseName)
+{
+    s_logFileBaseName = baseName;
+}
+
+QString AppLogController::logPath() const
+{
+    return logDirectory();
+}
+
 QString AppLogController::currentLogFile() const
 {
-    return logPath() + "/" + QGuiApplication::applicationName() + ".log";
+    return logPath() + "/" + logFileBaseName() + ".log";
 }
 
 QStringList AppLogController::logFiles() const
 {
     QDir dir(logPath());
     QStringList files;
-    foreach (const QString &file, dir.entryList({QGuiApplication::applicationName() + ".log*"})) {
+    // Note: "<app>.log*" deliberately doesn't match "<app>-support-*.log"
+    foreach (const QString &file, dir.entryList({logFileBaseName() + ".log*"})) {
         files.append(logPath() + "/" + file);
     }
     return files;
@@ -182,7 +199,7 @@ QString AppLogController::exportLogs()
     if (m_logFile.isOpen()) {
         m_logFile.flush();
     }
-    QFile f(logPath() + "/" + QGuiApplication::applicationName() + "-logs.txt");
+    QFile f(logPath() + "/" + logFileBaseName() + "-logs.txt");
     if (!f.open(QFile::WriteOnly)) {
         return QString();
     }
@@ -262,6 +279,29 @@ void AppLogController::openLogFile()
         qWarning() << "Cannot create cache location. Logging will not work.";
     }
 
+    // A dedicated log file name is unique per process and must not touch the files of
+    // other instances. Appending keeps it complete if logging is toggled at runtime.
+    QIODevice::OpenMode openMode = QFile::ReadWrite | QFile::Append;
+    if (s_logFileBaseName.isEmpty()) {
+        rotateLogFiles();
+        openMode = QFile::ReadWrite | QFile::Truncate;
+    }
+
+    m_logFile.setFileName(currentLogFile());
+    if (!m_logFile.open(openMode)) {
+        qWarning() << "Cannot open logfile for writing.";
+    } else {
+        qDebug() << "App log opened at" << m_logFile.fileName();
+    }
+}
+
+QString AppLogController::logFileBaseName() const
+{
+    return s_logFileBaseName.isEmpty() ? QGuiApplication::applicationName() : s_logFileBaseName;
+}
+
+void AppLogController::rotateLogFiles()
+{
     // Rotate old log files, keeping the last 5
     for (int i = 4; i > 0; i--) {
         if (QFile::exists(currentLogFile() + "." + QString::number(i))) {
@@ -273,13 +313,6 @@ void AppLogController::openLogFile()
     }
     if (QFile::exists(currentLogFile())) {
         QFile::rename(currentLogFile(), currentLogFile() + ".1");
-    }
-
-    m_logFile.setFileName(currentLogFile());
-    if (!m_logFile.open(QFile::ReadWrite | QFile::Truncate)) {
-        qWarning() << "Cannot open logfile for writing.";
-    } else {
-        qDebug() << "App log opened at" << m_logFile.fileName();
     }
 }
 

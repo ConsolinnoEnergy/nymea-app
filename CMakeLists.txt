@@ -59,6 +59,10 @@ option(NYMEA_ENABLE_FIREBASE "Enable Firebase Cloud Messaging integration" ON)
 # the com.apple.developer.nfc.readersession.formats entitlement.
 option(NYMEA_ENABLE_PHONE_NFC "Enable using the phone's NFC reader/writer for RFID tag scanning and the Write NFC tag assistant" ON)
 set(NYMEA_OVERLAY_PATH "" CACHE PATH "Optional overlay directory for branding")
+# URL scheme that starts an isolated support session (e.g. "my-app" for
+# my-app://connect?...). Empty disables the deep link handling. Overlays set it
+# in their overlay-config.cmake.
+set(NYMEA_DEEP_LINK_SCHEME "" CACHE STRING "URL scheme for support session deep links (empty = disabled)")
 set(NYMEA_IOS_BUNDLE_IDENTIFIER "io.guh.nymeaApp" CACHE STRING "iOS bundle identifier")
 set(NYMEA_IOS_TEAM_ID "" CACHE STRING "Apple Development Team ID")
 set(NYMEA_IOS_PROVISIONING_PROFILE "" CACHE STRING "iOS provisioning profile specifier")
@@ -127,6 +131,10 @@ if(ANDROID)
         "${APP_VERSION}\n${APP_REVISION}\n")
 
     add_link_options("-Wl,-z,max-page-size=16384")
+endif()
+
+if(NOT NYMEA_DEEP_LINK_SCHEME MATCHES "^([a-z][a-z0-9+.-]*)?$")
+    message(FATAL_ERROR "NYMEA_DEEP_LINK_SCHEME '${NYMEA_DEEP_LINK_SCHEME}' is not a valid lowercase URL scheme")
 endif()
 
 # Make config.h available to all targets

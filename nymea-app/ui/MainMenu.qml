@@ -106,6 +106,8 @@ Drawer {
                     ProgressButton {
                         imageSource: "qrc:/icons/edit.svg"
                         longpressEnabled: false
+                        // A support session is bound to a single device, connections can't be managed there
+                        visible: !supportSession
                         Layout.alignment: Qt.AlignBottom
                         color: topSectionLayout.configureConnections ? Style.accentColor : Style.iconColor
                         onClicked: {
