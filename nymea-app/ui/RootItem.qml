@@ -40,9 +40,7 @@ Item {
     id: root
 
     property bool currentHostIsHemsPro: false
-    readonly property string currentHostSerialNumber: swipeView.currentItem && swipeView.currentItem.engine
-                                                      ? swipeView.currentItem.engine.systemController.deviceSerialNumber
-                                                      : ""
+    property string currentHostSerialNumber: ""
     readonly property var currentPage: swipeView.currentItem ? swipeView.currentItem.pageStack.currentItem : null
     readonly property bool currentPageCompactsBottomMargin: currentPage
                                                           && currentPage.hasOwnProperty("applyRootItemBottomMarginCompaction")
@@ -192,6 +190,16 @@ Item {
                         target: root
                         property: "currentHostIsHemsPro"
                         value: hemsManagerInternal.proFeaturesAvailable
+                        when: swipeView.currentIndex === index
+                        restoreMode: Binding.RestoreNone
+                    }
+
+                    // Not via swipeView.currentItem: SwipeView does not emit currentItemChanged
+                    // when the Repeater inserts the delegate at the already set currentIndex
+                    Binding {
+                        target: root
+                        property: "currentHostSerialNumber"
+                        value: _engine.systemController.deviceSerialNumber
                         when: swipeView.currentIndex === index
                         restoreMode: Binding.RestoreNone
                     }
