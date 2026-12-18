@@ -7399,9 +7399,14 @@ Die Versuchsdauer muss mindestens 10 ms betragen.</translation>
 <context>
     <name>Nymea</name>
     <message>
-        <location filename="../ui/Nymea.qml" line="50"/>
+        <location filename="../ui/Nymea.qml" line="54"/>
         <source>%1 – Support session</source>
         <translation>%1 – Support-Sitzung</translation>
+    </message>
+    <message>
+        <location filename="../ui/Nymea.qml" line="55"/>
+        <source>Support session</source>
+        <translation>Support-Sitzung</translation>
     </message>
     <message>
         <location filename="../ui/Nymea.qml" line="197"/>

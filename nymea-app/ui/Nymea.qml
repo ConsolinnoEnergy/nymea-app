@@ -47,7 +47,12 @@ ApplicationWindow {
     minimumHeight: 580
     visibility: kioskMode ? ApplicationWindow.FullScreen : settings.viewMode
     color: Material.background
-    title: supportSession ? qsTr("%1 – Support session").arg(Configuration.appName) : Configuration.appName
+    // Support sessions show the device serial so parallel sessions can be told apart
+    title: !supportSession
+           ? Configuration.appName
+           : rootItem.currentHostSerialNumber !== ""
+             ? qsTr("%1 – Support session").arg(rootItem.currentHostSerialNumber)
+             : qsTr("Support session")
 
     Material.theme: NymeaUtils.isDark(Style.backgroundColor) ? Material.Dark : Material.Light
     Material.background: Style.backgroundColor

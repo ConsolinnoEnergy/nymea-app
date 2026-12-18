@@ -40,6 +40,9 @@ Item {
     id: root
 
     property bool currentHostIsHemsPro: false
+    readonly property string currentHostSerialNumber: swipeView.currentItem && swipeView.currentItem.engine
+                                                      ? swipeView.currentItem.engine.systemController.deviceSerialNumber
+                                                      : ""
     readonly property var currentPage: swipeView.currentItem ? swipeView.currentItem.pageStack.currentItem : null
     readonly property bool currentPageCompactsBottomMargin: currentPage
                                                           && currentPage.hasOwnProperty("applyRootItemBottomMarginCompaction")
